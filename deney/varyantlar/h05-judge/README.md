@@ -12,7 +12,7 @@
 ```bash
 env/.venv/bin/python -I varyantlar/h05-judge/test_h05.py            # rc=0 ⇔ 9/9
 # duman (foreground, ~10 s):
-python3 ../../.claude/skills/konudan-makale/scripts/kosum.py --kok $PWD --varyant h05-duman --seed 0 --asama 1 \
+python3 kosum.py --kok $PWD --varyant h05-duman --seed 0 --asama 1 \
   --hipotez H05 --ebeveyn 20261020-173615_h01-duman_s0 --zaman-siniri-dk 8 -- \
   $PWD/env/.venv/bin/python -I $PWD/varyantlar/h05-judge/varyant_kos.py --dal t1 --split smoke20 --seed 0 --out {RUN_DIR}
 # ön-uçuş / tam: kuyruk tur2 (beklenti kuyruk/tur2.beklenti.json). ŞEF başlatır: kuyruk.py --kok WS kos tur2 --kademeli

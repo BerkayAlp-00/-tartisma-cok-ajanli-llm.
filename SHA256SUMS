@@ -72,7 +72,7 @@ ba238b428bb3bb9b31fa7d29b86a141967b7a6566f47e422b67c3e145d1fae9c  ./deney/notlar
 2220dddbadbecf6c237f8bf7a34a8d18cb78016017ee044cdf802ee602e1b3ba  ./deney/notlar/on-kayit-metrikler.md
 69b489503eac9cea1fccc349f29765f6da8e19ac3914230983839fb1735b183c  ./deney/notlar/references-cekirdek.bib
 8f8d8b0d18959605a5ea0fc8cfeddb6a3e68a772578005ffca4f02a7e3a580f5  ./deney/notlar/sicaklik-karari.md
-d23fb7f3e519213fd2ec31230fc49445cd4f655e1e2418f84cf1d8ca06010168  ./deney/rakip/KURULUM.md
+b7f362dbb3b145662a9a96f3679cfd8ff3ca64af198236e1cbbad152ae8c117f  ./deney/rakip/KURULUM.md
 c0a73655783b9828c0e923989a8b92ba3578287b55194c1c44ac3d6c7bc4c11b  ./deney/scripts/butce_toplam.py
 649c74920b0bf54c9523eb62a75ac2ce292fe2d461867d4b61405d48343653c2  ./deney/scripts/critic_kanal.py
 e2d97708bc724ea20c39da8ab295dd458fa976eb757bfab79dbf0a7bb4abe158  ./deney/scripts/degerlendir.py
@@ -225,7 +225,7 @@ ac9c6ee4b66e2af941332d79e7ff2a99e32d71a408ca4e5d5b7c077d63772ffb  ./deney/sonucl
 e542a3f981c864e2f5e250bd92dbf0ec7b6072f8b153af538e457d127af0b72b  ./deney/sonuclar/teshis-k3-baseline.md
 639ec1f9831bbdd1d3abbb806b8561c4d504a174f670d7a5f0e785c56425c27e  ./deney/sonuclar/test-leaderboard.csv
 83a198ac6ef980a49f959e5f7d0578886f46206933e57eb2cf8751e2bb4eee1b  ./deney/sonuclar/test-leaderboard.md
-73ddb77b61097c6c613e42b4b90fbfca67c3010b53c1dd4d4e9b5b56a6750632  ./deney/varyantlar/h01-du-debate/README.md
+2640fe07c077c87563dc5bbdc8818b2ebf41559f91e0fb9dafdb7c0ffe70c93c  ./deney/varyantlar/h01-du-debate/README.md
 aae1a4cbe3f06908de30b6aeebc5eea00a49a91593db34b82c825e638190767e  ./deney/varyantlar/h01-du-debate/du_cekirdek.py
 9f17b287564f2d3bbb230a7ed7cd390142f70b329da4a6e65a60c601b17597d9  ./deney/varyantlar/h01-du-debate/test_du.py
 3bc43913d0d9538b500912279de8c4e7ddf6af7d02bdf2de64c59407fa23c4fd  ./deney/varyantlar/h01-du-debate/varyant_kos.py
@@ -235,15 +235,15 @@ ec07f524cc7fc8aade7a3e2628ddfb56cbf096492ee0b53332168c6c8abae2ca  ./deney/varyan
 d39845d504f66cd7d62865e39c06be9c4a808237ef0056cb7457756846a2bf43  ./deney/varyantlar/h02-h03-hesap/duman/H03-uzunluk-s0.csv
 2b36c9f12fc4c48159b6f182373f8008bb7681724e1a017b6b86855f03375f27  ./deney/varyantlar/h02-h03-hesap/hesap.py
 697d525815bc77207513f3f89c689c23e0f6e97b4669e5cb4ad2fc83d67c9083  ./deney/varyantlar/h02-h03-hesap/test_hesap.py
-393ad56e6af34d146259bea8372c5ad8eebd8d461e862a8ffa2f0422779958a7  ./deney/varyantlar/h04-critic-okuma/README.md
+c13f68ad148c969ad0defcf2b93118275666d1fafd0ca1d3b4fe8ee1b40405ab  ./deney/varyantlar/h04-critic-okuma/README.md
 5ea8268040be6b882a45c68914f8d06c0d8907bf68732a420bfd0651441e2183  ./deney/varyantlar/h04-critic-okuma/critic_kanal_h04.py
 c3984a13290ad9435328632e8cc97f4403c0d36387390f1ade060111e5cd9a57  ./deney/varyantlar/h04-critic-okuma/maske.py
 12e87863ab6fb2c4b36f8eee6ffed2cc8a6e9bcea37f4e02b90bf7e049e48d6f  ./deney/varyantlar/h04-critic-okuma/test_h04.py
 97dec7ab0ef456511033e78250f3811acf3dfebde5b3400af86a216d200ea1c3  ./deney/varyantlar/h04-critic-okuma/varyant_kos.py
-3ee821e5664737c8c9344541badcdd10007c93b1808634422f2d3d7038d501f4  ./deney/varyantlar/h05-judge/README.md
+bffed535c87725530c4c24802411cf4dc17aca32ed8be55d5b1992182a963fcd  ./deney/varyantlar/h05-judge/README.md
 ca8a5aa4d2789e1c2ccece2b690b0bcf389a312889198d476193537053e97f66  ./deney/varyantlar/h05-judge/test_h05.py
 8e17db236a95ae43f35aa8f3f42695f2e4cd79278358c01bd2c679054316959c  ./deney/varyantlar/h05-judge/varyant_kos.py
-1b5473bac369e30ffc88cc49438f38dc9788cd85e049d912e04a0ace2c421ffd  ./deney/varyantlar/h06-inatcilik/README.md
+752e1b566630180b499516598ee2ee8ce5fed9c9ea57518f5581729d28c10770  ./deney/varyantlar/h06-inatcilik/README.md
 0fa73e029097a57caaab466331269235edb677cd390980c132a714e9e96040a6  ./deney/varyantlar/h06-inatcilik/test_h06.py
 a203f07db98b9747ae66ed3927d4f8b7b1e3c694f9eedd6793d93929e046f2ae  ./deney/varyantlar/h06-inatcilik/varyant_kos.py
 0b0dfa794669fb1086462d34a162a3c285a02fcebf8736cb631a5253f5b500f4  ./deney/varyantlar/h07-tot/README.md
@@ -269,7 +269,7 @@ c75197c9508562b9fd289f83767b102bfa6456f5ef0186e657987555039c585f  ./deney/varyan
 2aa6b1b359611e0b3c6ef9e8bb71e4d72d8be7637563ec9fe90405c2a5768771  ./deney/varyantlar/h09-react/react_istem.py
 b42e027de465b6aefe014b11774dde505bd6446ddd176a141a387cf597cdcd98  ./deney/varyantlar/h09-react/react_kos.py
 6650ab308431f3aec9e5e82e2d64ab2d1af887f37b6d27c733607ff49dc475ef  ./deney/varyantlar/h09-react/test_react.py
-551110b87779ffef70d922becb3666085b8b60a05e68cc69144bb3374cfcb9ab  ./deney/varyantlar/h10-izgara/README.md
+6a36d13957a788bb13c40e654af074b078c52624f3f6934772b575e7150aa25b  ./deney/varyantlar/h10-izgara/README.md
 63c1e3e1134b27b31136cec814a57aa248f1e059cafe7dd36d86b10f9d23991f  ./deney/varyantlar/h10-izgara/izgara_kos.py
 648252795001bce2a2438b65fe5f662f29b8b5d8e963e2d923eeeb0e578e7b4b  ./deney/varyantlar/h10-izgara/kaynak_kilit.json
 ed6c838dd879046cbb91adf9089b705b4c2fcaf3c717be304c288c2e7a99575d  ./deney/varyantlar/h10-izgara/test_izgara.py

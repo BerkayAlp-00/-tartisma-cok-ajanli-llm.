@@ -10,7 +10,7 @@
 ## Koşma (WS kökünden)
 ```bash
 env/.venv/bin/python -I varyantlar/h06-inatcilik/test_h06.py        # rc=0 ⇔ 9/9
-python3 ../../.claude/skills/konudan-makale/scripts/kosum.py --kok $PWD --varyant h06-duman --seed 0 --asama 1 \
+python3 kosum.py --kok $PWD --varyant h06-duman --seed 0 --asama 1 \
   --hipotez H06 --ebeveyn 20261020-173615_h01-duman_s0 --zaman-siniri-dk 8 -- \
   $PWD/env/.venv/bin/python -I $PWD/varyantlar/h06-inatcilik/varyant_kos.py --split smoke20 --seed 0 --out {RUN_DIR}
 # ön-uçuş / tam: kuyruk tur2 (ŞEF başlatır)

@@ -27,7 +27,7 @@ env/.venv/bin/python -I varyantlar/h10-izgara/test_izgara.py        # rc=0 ⇔ 1
 env/.venv/bin/python -I scripts/izgara_analiz.py --dogrula          # regresyon + sahte birim testi
 env/.venv/bin/python -I varyantlar/h10-izgara/izgara_kos.py --butce # kart §6 projeksiyonu (yalnız okur)
 # duman (foreground, ~1 dk):
-python3 ../../.claude/skills/konudan-makale/scripts/kosum.py --kok $PWD --kuyruk izgara-val --varyant h10-h04-R2-duman --seed 0 --asama 1 \
+python3 kosum.py --kok $PWD --kuyruk izgara-val --varyant h10-h04-R2-duman --seed 0 --asama 1 \
   --hipotez H10 --ebeveyn 20261020-200151_h04-duman_s0 --zaman-siniri-dk 10 -- \
   env MISTRAL_RPM=1200 DEBATE_PARALEL=32 $PWD/env/.venv/bin/python -I $PWD/varyantlar/h10-izgara/izgara_kos.py \
   --rol h04 --hedef-R 2 --split smoke20 --seed 0 --out {RUN_DIR}

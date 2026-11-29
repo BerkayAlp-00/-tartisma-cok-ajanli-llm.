@@ -14,7 +14,7 @@
 ```bash
 env/.venv/bin/python -I varyantlar/h01-du-debate/test_du.py          # rc=0 ⇔ 14/14
 # duman (foreground, ~1 dk):
-python3 ../../.claude/skills/konudan-makale/scripts/kosum.py --kok $PWD --varyant h01-duman --seed 0 --asama 1 \
+python3 kosum.py --kok $PWD --varyant h01-duman --seed 0 --asama 1 \
   --hipotez H01 --ebeveyn 20261020-155536_baseline_s0 --zaman-siniri-dk 5 -- \
   $PWD/env/.venv/bin/python -I $PWD/varyantlar/h01-du-debate/varyant_kos.py --split smoke20 --seed 0 --out {RUN_DIR}
 # ön-uçuş / tam: kuyruk tur1 (beklenti kuyruk/tur1.beklenti.json). ŞEF başlatır: kuyruk.py --kok WS kos tur1 --kademeli

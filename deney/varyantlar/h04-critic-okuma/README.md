@@ -15,7 +15,7 @@
 ## Koşma (WS kökünden)
 ```bash
 env/.venv/bin/python -I varyantlar/h04-critic-okuma/test_h04.py     # rc=0 ⇔ 13/13
-python3 ../../.claude/skills/konudan-makale/scripts/kosum.py --kok $PWD --varyant h04-duman --seed 0 --asama 1 \
+python3 kosum.py --kok $PWD --varyant h04-duman --seed 0 --asama 1 \
   --hipotez H04 --ebeveyn 20261020-173615_h01-duman_s0 --zaman-siniri-dk 8 -- \
   $PWD/env/.venv/bin/python -I $PWD/varyantlar/h04-critic-okuma/varyant_kos.py --split smoke20 --seed 0 --out {RUN_DIR}
 env/.venv/bin/python -I varyantlar/h04-critic-okuma/critic_kanal_h04.py --run runs/<h04 koşumu>   # K1–K3 olay listesi

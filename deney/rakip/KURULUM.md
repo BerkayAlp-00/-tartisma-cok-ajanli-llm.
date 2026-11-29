@@ -31,7 +31,7 @@ uv pip freeze -p env/.venv/bin/python | diff - env/requirements.lock   # → far
 env/.venv/bin/python -I scripts/test_degerlendir.py      # 22 çıkarma vakası + 4 test → başarısız: 0
 # Anahtar: ~/.config/mistral/api_key (600) veya MISTRAL_API_KEY (workspace'e yazılmaz)
 # Duman (foreground, ~10 s):
-python3 ../../.claude/skills/konudan-makale/scripts/kosum.py --kok $PWD --varyant baseline-duman --seed 0 --asama 1 \
+python3 kosum.py --kok $PWD --varyant baseline-duman --seed 0 --asama 1 \
   --etiket "duman" --zaman-siniri-dk 4 -- $PWD/env/.venv/bin/python -I $PWD/scripts/rakip_kos.py --split smoke20 --seed 0 --out {RUN_DIR}
 ```
 
