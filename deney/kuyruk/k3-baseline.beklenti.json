@@ -1,0 +1,52 @@
+{
+  "_aciklama": "ÖN-KAYIT (rakip-kurucu, 2026-10-20 15:40, kuyruk satırlarından ve tüm kuyruk koşumlarından ÖNCE yazıldı; sonradan DEĞİŞTİRİLMEZ). Kuyruk k3-baseline: tek-ajan sıfır-örnekli CoT (cot-v1 sha1 73476251…6520) + hesaplama-eşleşmiş SC kontrolü için örnek havuzu, ministral-8b-2512 (Mistral API), T=0.7 top_p=0.95 max_tokens=4096. Varyant adları: baseline-duman (aşama 1), baseline-onucus + sc-havuz-onucus (aşama 2), baseline + sc-havuz (aşama 3). replikasyon_kapisi.py yalnız 'baseline' (val300 tam) koşumlarını toplar. ARALIK GEREKÇESİ: (a) K1 sondası (konu.md, 32 train_rest problemi, T=0.7, kaba çıkarıcı) CoT ~0.72 → alt sınır 0.72 − 2·√(0.72·0.28/32) ≈ 0.56 → 0.55; (b) Mistral model kartı (huggingface.co/mistralai/Ministral-3-8B-Instruct-2512, 2026-10-20 erişim) Ministral 3 8B Instruct MATH Maj@1 = 0.876; GSM8K MATH'tan kolay olduğundan beklenen nokta ~0.88–0.95 (kartta GSM8K değeri YOK); (c) K3 foreground dumanı smoke20 seed0 = 20/20 (Wilson %95 alt sınır 0.84); (d) üst sınır = etiket gürültüsü tavanı: Vendrow ve ark. 2025 (arXiv:2502.03461) rastgele 300 GSM8K sorusunda 26 belirsiz/kötü kurulmuş + 1 yanlış etiket → orijinal etiketlerle tavan <1; data_manifest.md: >0.981 kırmızı bayrak → ust 0.98. Şefin örnek aralığı 0.55–0.92'nin üst ucu (b)+(c) ile çeliştiği (yanlış İHLAL riski) için 0.98'e çekildi; daha iyi sonucun sızıntı soruşturması replikasyon kapısının işidir. Aşama 2'de farkli_seedler_farkli YOK: 60 problemde iki seed'in aynı doğruluğu vermesi şansla ~%10–15 olası (eşleştirilmiş fark sd ≈ 3 problem) → yanlış İHLAL; seed bağlılığı aşama 3'te (3 seed × 300) sınanır. NOT: n_hata/none/kırpılma ikincil kuralları koşum başına uygulanır.",
+  "metrik": "val_accuracy",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — smoke20 seed 0, kod yolu + API + çıkarıcı çalışıyor mu",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "aralik", "varyant": "baseline-duman", "alt": 0.50, "ust": 1.0, "kaynak": "metrik tanımı [0,1]; alt 0.50 = K1 sondası 0.72'nin n=20'de ~2.2 SE altı (kaba bozulma dedektörü)"},
+        {"tur": "min_kosum", "n": 1},
+        {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.05},
+        {"tur": "ikincil_aralik", "metrik": "kirpildi_orani", "alt": 0.0, "ust": 0.02}
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — CoT val300[0:60] × seed 1,2 + SC havuzu val300[0:20] × N=10 seed 8; bütün kollar, tam kod yolu",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "kollar_farkli"},
+        {"tur": "aralik", "varyant": "baseline-onucus", "alt": 0.55, "ust": 0.98, "kaynak": "K1 sondası ~0.72 (32 train, T=0.7) −2SE → 0.55; Ministral-3-8B-Instruct-2512 model kartı MATH Maj@1 0.876 (GSM8K yok); üst = GSM8K etiket gürültüsü tavanı (Vendrow ve ark. 2025, arXiv:2502.03461; data_manifest >0.981 bayrak). n=60'ta SE ≈ 0.04, gevşetme yok (aynı tam kod yolu, yalnız problem sayısı kısa)"},
+        {"tur": "aralik", "varyant": "sc-havuz-onucus", "alt": 0.55, "ust": 0.99, "kaynak": "SC çoğunluk oyu ≥ tek örnek CoT (Wang ve ark. 2023, ICLR, arXiv:2203.11171); alt = CoT alt sınırı; n=20 tanecik 0.05 olduğundan üst 0.99"},
+        {"tur": "sure_orani", "referans": "baseline-onucus", "en_cok": 8.0},
+        {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.05},
+        {"tur": "ikincil_aralik", "metrik": "kirpildi_orani", "alt": 0.0, "ust": 0.02},
+        {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 900}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — CoT val300 × seed 0,1,2 (varyant baseline → replikasyon kapısı) + SC havuzu val300 × N=10 seed 9 (varyant sc-havuz; SC-k, k≤10, sonradan)",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "farkli_seedler_farkli"},
+        {"tur": "kollar_farkli"},
+        {"tur": "min_kosum", "n": 4},
+        {"tur": "aralik", "varyant": "baseline", "alt": 0.55, "ust": 0.98, "kaynak": "K1 sondası ~0.72 (32 train, T=0.7) −2SE → 0.55; Ministral-3-8B-Instruct-2512 model kartı MATH Maj@1 0.876 (GSM8K yok); üst = GSM8K etiket gürültüsü tavanı (Vendrow ve ark. 2025, arXiv:2502.03461; data_manifest >0.981 bayrak)"},
+        {"tur": "aralik", "varyant": "sc-havuz", "alt": 0.55, "ust": 0.99, "kaynak": "SC çoğunluk oyu ≥ tek örnek CoT (Wang ve ark. 2023, arXiv:2203.11171); alt = CoT alt sınırı"},
+        {"tur": "yon_vs", "varyant": "sc-havuz", "referans": "baseline", "beklenen": "+", "en_az": -0.02},
+        {"tur": "tavan", "varyant": "sc-havuz", "referans": "baseline", "en_cok": 0.18, "kaynak": "Wang ve ark. 2023 (ICLR) Tablo 2 GSM8K: SC'nin CoT'a en büyük kazancı ≈ +17.9 puan (PaLM-540B 56.5→74.4; code-davinci-002 60.1→78.0); tavana yakın 8B modelde kazanç çok daha küçük beklenir"},
+        {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.05},
+        {"tur": "ikincil_aralik", "metrik": "kirpildi_orani", "alt": 0.0, "ust": 0.02},
+        {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 5400}
+      ]
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+ "_aciklama": "H10 kaynak kilidi (deney-yürütücü, 2026-10-24): ilk h10-* koşumundan ÖNCE yazıldı (kart §0, §7). Kaynak kayıtlar yalnız okunur, yeniden koşulmaz. Betik sha256'ları koşum sırasında değişmemeli (izgara_kos.py debate_config.json'a da yazar). scripts/ek_analiz_h09.py başka ajanın yazım sürecinde olduğu için burada kilitlenmedi (H09 kartı kendi kilidini tutar).",
+ "zaman": "2026-10-24T03:28:44",
+ "kart": {
+  "yol": "hipotezler/H10-izgara.md",
+  "sha256": "0e0ff783760f61d2d73f8cef442f5bad9b2154e0c7e5dd23afa547368335c8e1",
+  "mtime": "2026-10-24T03:04:30"
+ },
+ "kaynak_kayitlar": {
+  "runs/20261020-173615_h01-duman_s0": {
+   "rol": "h01",
+   "split": "smoke20",
+   "seed": 0,
+   "predictions_sha256": "165e45eb9b987952cb0c8df869f864567d48d0f239cfa0f9cf25a39fdd7f575f",
+   "done_rc": 0
+  },
+  "runs/20261020-173927_h01_s0": {
+   "rol": "h01",
+   "split": "val300",
+   "seed": 0,
+   "predictions_sha256": "d0b4bde86a927724215c51c924efc4653f92fcc142882ba6fed23b3a407f8fb2",
+   "done_rc": 0
+  },
+  "runs/20261020-175504_h01_s1": {
+   "rol": "h01",
+   "split": "val300",
+   "seed": 1,
+   "predictions_sha256": "b4ad752a179d949ae30f5ea9d82ca04779d9d3a943a45b61380868d65a85bd55",
+   "done_rc": 0
+  },
+  "runs/20261020-181112_h01_s2": {
+   "rol": "h01",
+   "split": "val300",
+   "seed": 2,
+   "predictions_sha256": "70d2ad4a0791ff18e604a593f8beb0cd19a350f39ab7d4387d3fccdf857b7953",
+   "done_rc": 0
+  },
+  "runs/20261020-200151_h04-duman_s0": {
+   "rol": "h04",
+   "split": "smoke20",
+   "seed": 0,
+   "predictions_sha256": "d6e8377ae03c54d3e5af747db3a844fe188ccbbca3428cfca0f2760d4107914b",
+   "done_rc": 0
+  },
+  "runs/20261020-202502_h04_s0": {
+   "rol": "h04",
+   "split": "val300",
+   "seed": 0,
+   "predictions_sha256": "5a675ed85b119d08c0a3bd69025e2be2a5e8b2e9bb2a544250917edd52913c60",
+   "done_rc": 0
+  },
+  "runs/20261020-203209_h04_s1": {
+   "rol": "h04",
+   "split": "val300",
+   "seed": 1,
+   "predictions_sha256": "19497463ee8abe5294827b87070b247b258bf8aa6ecbc0f57a669104da544ded",
+   "done_rc": 0
+  },
+  "runs/20261020-203914_h04_s2": {
+   "rol": "h04",
+   "split": "val300",
+   "seed": 2,
+   "predictions_sha256": "03926bf29a0f932bbd0e0467958686efb8b7e6ce4213c5d3ffb39698b169036c",
+   "done_rc": 0
+  },
+  "runs/20261020-200137_h06-duman_s0": {
+   "rol": "h06",
+   "split": "smoke20",
+   "seed": 0,
+   "predictions_sha256": "6c80d3c179d244f9e31426f1f3aa67237fec07b84c99716af202acfab99d2599",
+   "done_rc": 0
+  },
+  "runs/20261020-200905_h06_s0": {
+   "rol": "h06",
+   "split": "val300",
+   "seed": 0,
+   "predictions_sha256": "3d1aeca46edb57ccb259e5d3b8d783253c3c035df16aae9a4911c5466f800045",
+   "done_rc": 0
+  },
+  "runs/20261020-201417_h06_s1": {
+   "rol": "h06",
+   "split": "val300",
+   "seed": 1,
+   "predictions_sha256": "fb638f81a1017f27c1fe3bf1435a932c4fd3eb9fc5dac49db6cb0df9f6ca6533",
+   "done_rc": 0
+  },
+  "runs/20261020-201935_h06_s2": {
+   "rol": "h06",
+   "split": "val300",
+   "seed": 2,
+   "predictions_sha256": "2da17bf4d5579f9564e3365133d90b5676d4529cc0714af52386b8a04107d9b8",
+   "done_rc": 0
+  }
+ },
+ "betik_sha256": {
+  "varyantlar/h10-izgara/izgara_kos.py": "63c1e3e1134b27b31136cec814a57aa248f1e059cafe7dd36d86b10f9d23991f",
+  "varyantlar/h10-izgara/test_izgara.py": "ed6c838dd879046cbb91adf9089b705b4c2fcaf3c717be304c288c2e7a99575d",
+  "scripts/izgara_analiz.py": "564a84365667fd033d8759069bc8651c840ebaab02e4b966d4c063240bc9949b",
+  "scripts/llm_istemci.py": "a11c033d8da0b9ae75fc9893457ce09d0cef42ed98b3a107c78ce7c16adbb068",
+  "scripts/degerlendir.py": "e2d97708bc724ea20c39da8ab295dd458fa976eb757bfab79dbf0a7bb4abe158",
+  "scripts/promptlar.py": "7ef06783458e3326ea2d2aa149fc2c50b6c91e2934097bcc346eff172dc71230",
+  "scripts/metrikler.py": "f8851fce34549f52d555213d29039a5ddac7fc0f87dd7a5804c9da963e14ec65",
+  "scripts/ek_analiz.py": "c706b40716bf7f23d75a5d3bd957909d9d505cc548cefcd651d35080cb657ebf",
+  "scripts/k5_analiz.py": "719dd4afa74c81c89b0bc04e3ff46f55634df5da5c219bee35918d5da2f84160",
+  "scripts/k5_test_sarmal.py": "c001ae25df5530513fcdf534aae7ac55a7fbdfd5428a7accc9e8cf043bd1c789",
+  "scripts/tahlil_tur1.py": "07a0817aff3185225cc3ca04ad1f017fa6a6e51fc369907920959edcce1f39ea",
+  "scripts/tahlil_tur2.py": "0ec8bbfd7dca7c19e8bb1b08efa567afac063527adaac8ab1de9b2e465ead2fa",
+  "varyantlar/h01-du-debate/du_cekirdek.py": "aae1a4cbe3f06908de30b6aeebc5eea00a49a91593db34b82c825e638190767e",
+  "varyantlar/h01-du-debate/varyant_kos.py": "3bc43913d0d9538b500912279de8c4e7ddf6af7d02bdf2de64c59407fa23c4fd",
+  "varyantlar/tur2-ortak/tur2_ortak.py": "ca7ae30770b947d52ab9e7b21f48fe03741f173ede16ea50ba9a414ff007108e",
+  "varyantlar/h04-critic-okuma/varyant_kos.py": "97dec7ab0ef456511033e78250f3811acf3dfebde5b3400af86a216d200ea1c3",
+  "varyantlar/h04-critic-okuma/maske.py": "c3984a13290ad9435328632e8cc97f4403c0d36387390f1ade060111e5cd9a57",
+  "varyantlar/h04-critic-okuma/critic_kanal_h04.py": "5ea8268040be6b882a45c68914f8d06c0d8907bf68732a420bfd0651441e2183",
+  "varyantlar/h06-inatcilik/varyant_kos.py": "a203f07db98b9747ae66ed3927d4f8b7b1e3c694f9eedd6793d93929e046f2ae",
+  "varyantlar/h02-h03-hesap/hesap.py": "2b36c9f12fc4c48159b6f182373f8008bb7681724e1a017b6b86855f03375f27",
+  "data/splits/val300.jsonl": "4069142df04199bc982b6eef1cfaf201914778673befaea59482c6d0f8fcc9b4",
+  "data/splits/smoke20.jsonl": "b5654e520deb3e5d0808e05c28a6062877b999e30cdfaca092e816e4679a893c"
+ },
+ "yeniden_uretim_denetimi": {
+  "tanim": "kart §1.4: H01 kaydının t≤1'ine tur_ekle(h01, R=2) + kayıtlı içerikleri geri veren sahte LLM → kayıtlı t=2 çağrıları",
+  "sonuc": {
+   "cagri": 2700,
+   "du_mesaji_farkli": 0,
+   "prompt_sha1_farkli": 0,
+   "seed_farkli": 0,
+   "pred_farkli": 0
+  }
+ },
+ "kapi0_butce": {
+  "butce_sayac": 125909,
+  "butce_bekleyen_ek": 0,
+  "butce_bekleyen_detay": {
+   "ek-val (kuyruk süreci ölü; sayılmadı)": 0
+  },
+  "butce_h09_kalan": 11079,
+  "butce_h09_cbar": 2.745,
+  "butce_h10_kalan": 0,
+  "butce_P": 136988,
+  "butce_tavan": 160000,
+  "butce_uyari_80": 0,
+  "butce_token_sayac": 98211848
+ }
+}

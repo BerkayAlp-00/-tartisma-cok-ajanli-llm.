@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Bu kodu kullanırsanız lütfen makaleye atıf yapın."
+title: "Çok-Ajanlı Tartışmanın Kazancı Nereden Gelir? Küçük Açık Bir Dil Modelinde GSM8K Üzerinde Eşit Bütçeli Öz-Tutarlılığa Karşı Ön-Kayıtlı Bir Sınama"
+authors:
+  - family-names: ALP
+    given-names: Berkay
+    orcid: "https://orcid.org/0009-0009-2925-8949"
+    affiliation: "Ostim Teknik Üniversitesi"
+  - family-names: ASIL
+    given-names: Ufuk
+    orcid: "https://orcid.org/0000-0001-6769-2097"
+    affiliation: "Ostim Teknik Üniversitesi"
+license: MIT
+date-released: 2026-11-26
+keywords:
+  - large language models
+  - multi-agent debate
+  - self-consistency
+  - GSM8K
+  - preregistration

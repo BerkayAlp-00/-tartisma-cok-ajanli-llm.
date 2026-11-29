@@ -1,0 +1,976 @@
+{
+ "_aciklama": "ÖN-KAYIT (deney-yürütücü, 2026-10-24 03:29; hipotezler/H10-izgara.md (mtime 2026-10-24 03:04:30) ve şef onayından SONRA, kuyruk/izgara-val.jsonl satırlarından, foreground dumandan ve hiçbir h10-* koşumundan ÖNCE yazıldı; sonradan DEĞİŞTİRİLMEZ). Kuyruk izgara-val = H10 tur × rol ızgarasının 5 eksik hücresi (kart §6 öncelik sırası: H01 R3 → H04 R2 → H06 R2 → H04 R3 → H06 R3), val300 × S=0,1,2, test YOK (izgara_kos.py test1319'u ve --test-kilidi-ac'ı dosya açmadan reddeder). AŞAMA NUMARALARI (kart 'duman · ön-uçuş · tam' akışının iç içe kayıt gereği ikiye bölünmüş hâli): R3 hücresi aynı seed'in R2 kaydının ÜZERİNE kurulur (kart §0 'hücreler iç içedir'; §6 akış 4 'her R3, aynı seed'in R2 kaydı rc=0 ve kapıdan geçmiş olunca başlar'), bu yüzden her kademe R2-düzeyi (a) ve R3 (b) olarak iki aşamadır: 1 duman-a, 2 duman-b, 3 ön-uçuş-a, 4 ön-uçuş-b, 5 tam-a, 6 tam-b. Ön-uçuş = S0'ın val300[0:40]'ı ve NİHAİ KAYDIN PARÇASIDIR (kart §6 Bütçe: ayrı koşulmaz, tam S0 --offset 40); analiz (scripts/izgara_analiz.py) S0'ı birleştirir. MEKANİK KURALLAR = kart §0 'Öldürme kuralı (i)' birebir (metrics.json anahtarları kuralların 'kaynak' alanında); duman aşamalarında oran eşikleri tek olay toleranslıdır (smoke20'de Solver 60 çağrı → 1 olay %1.67, Critic 20 çağrı → 1 olay %5; tur1/tur2 ile aynı ilke). Kart 'tetiklenirse o hücre durur ve H10b açılır, diğer hücreler sürer' der; kuyruk kapısı bütün kuyruğu durdurur → şef teşhis eder, sağlam hücreler yeni kuyruk adıyla (izgara-val-v2) sürer. PLASEBO YAKALAYICI (kollar_farkli yerine): beklenti_kontrol'ün kollar_farkli kuralı farklı hücrelerin aynı seed'deki doğruluklarını karşılaştırır; iç içe tasarımda ve 40/300 problemde eşit doğruluk beklenen sonuçtur (kaynak dilimde H01/H04/H06 hepsi 39/40; kart beklentisi Δ ≈ 0), plasebo kanıtı değildir. Asıl soru 'yeni tur gerçekten koşuldu ve modele ulaştı mı'dır: yeni_tur_onceki_ayni_icerik_orani ≤ 0.10, kart_cagri_sapma = 0, rol bloğu tam bir kez ve çıkarılınca Du mesajına bayt eşit, kayıt denetimi 0. YÖN (yon_vs yerine): kart beklentisi hücre başına Δ(R − R1) ∈ [−1.0, +0.67] puan, nokta −0.11…+0.11 (≈ 0); ebeveyn (R−1) bu kuyrukta ayrı bir varyant değil (aynı kayıt), yon_vs 'veri yok' verirdi. Her koşum kendi eşleştirilmiş Δ'sını aynı kaydın R−1 ve R=1 kararlarına karşı yazar (delta_vs_ebeveyn, delta_vs_R1); aşama 3–4'te kartın E-kapısı |Δ| ≤ 3/40 birebir, aşama 5–6'da seed başına bant (üst = kartın val300 yapısal görülmemiş-iyi eşiği, alt = kaba bozulma). GÖRÜLMEMİŞ-İYİ (tavan yerine): 'tavan' kuralının referansı (CoT) bu kuyrukta yok; kartın 'hücre − CoT > +2.34 (oracle@30)' eşiği aralık üst sınırı 0.9967 olarak, 'Δ(R) − Δ(R−1) > +1.0' eşiği delta_vs_ebeveyn üst sınırı 0.0099 olarak uygulanır. 3-seed toplamı gerektiren eşikler (W→C'nin ≥ %50'si {5515, 5599}'dan; c30 = 0 problemde doğru; H04 M3 ≥ 1; literatür eşikleri hücre − SC_eşit > +3.0, hücre − CoT > +8.0, tur başına > +2.0) betik kapısıyla ifade edilemez; scripts/izgara_analiz.py 'gorulmemis_iyi_bayraklari' alanında verir. BÜTÇE: kart §6 Kapı 0 deney-yürütücü tarafından ilk koşumdan önce hesaplandı (varyantlar/h10-izgara/kaynak_kilit.json kapi0_butce: P(H10 hariç) = 136 988; + H10 ≈ 15.95k → ≈ 152.9k ≤ 160 000); Kapı 1 her koşumun metrics.json'undaki butce_P ile her aşama kapısında (özellikle aşama 3 = S0 ilk 40 sonrası) sınanır. farkli_seedler_farkli (aşama 5–6): S0 parçası 260, S1/S2 300 problemdir; iki tam seed'in eşit çıkması mümkündür, kural yalnız ÜÇ seed bit-bit aynıysa ihlal verir. sure_orani kullanılmadı (referans kol yok); egitim_sure_sn üst sınırları zaman-sınırı ile tutarlı. Koşum env'i: MISTRAL_RPM=1200 DEBATE_PARALEL=32 (API Pro; komut satırında env ile). Kuyruk --paralel 1 ile koşulmalı (her koşum kendi 1200/dk sınırlayıcısına sahip).",
+ "metrik": "val_accuracy",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN-a — smoke20 × S0, R−1 kaynağı sabit kayıt olan üç hücre: h10-h01-R3-duman (60 çağrı), h10-h04-R2-duman (80; deney-yürütücü FOREGROUND, --kuyruk izgara-val --asama 1), h10-h06-R2-duman (60). Kod yolu, kaynak okuma, kopya/tek-değişken denetimi, mekanik kill listesi.",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h01-R3-duman",
+     "alt": 0.5,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı [0,1]; alt 0.50 kaba bozulma dedektörü (kaynak dumanlar smoke20 S0: H01 t0/t1/t2 20/20/20, H04 t1 20/20, H06 t1 20/20)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h04-R2-duman",
+     "alt": 0.5,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı [0,1]; alt 0.50 kaba bozulma dedektörü (kaynak dumanlar smoke20 S0: H01 t0/t1/t2 20/20/20, H04 t1 20/20, H06 t1 20/20)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h06-R2-duman",
+     "alt": 0.5,
+     "ust": 1.0,
+     "kaynak": "metrik tanımı [0,1]; alt 0.50 kaba bozulma dedektörü (kaynak dumanlar smoke20 S0: H01 t0/t1/t2 20/20/20, H04 t1 20/20, H06 t1 20/20)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kalıcı API hatası > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §1.4 kopya/tek-değişken/seed/H04 Critic^t girdisi denetimi (izgara_kos.denetle)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kart_cagri_sapma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §5: H01/H06 3(R+1), H04 3+4R çağrı/problem"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: son karar None > %2"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.02,
+     "kaynak": "kart §0: yeni turda finish_reason=length > %1 (Solver)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: yeni turda length > %1 (Critic, ayrı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_verdict_none_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: VERDICT ayrıştırılamayan Critic çağrısı > %5"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kopya_bayt_esit_degil_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kopyalanan turlar (H04 Critic^{≤R−1} dahil) bayt eşit değil > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tek_degisken_orani",
+     "alt": 1.0,
+     "ust": 1.0,
+     "kaynak": "kart §0/§1.4: rol bloğu çıkarılınca Du mesajına bayt eşitlik < %100"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "rol_blogu_hatali_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §7: rol bloğu turda tam bir kez"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maske_kacak_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: H04 Solver mesajında maskelenmemiş dayanaksız sayı > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "seed_hata_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0/§1.5: seed formülü dışı ya da çakışan seed > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "girdi_token_32k_asan_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: girdi token > 32 000 (bağlam bekçisi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "yeni_tur_onceki_ayni_icerik_orani",
+     "alt": 0.0,
+     "ust": 0.1,
+     "kaynak": "plasebo yakalayıcı: H01 kaydında S^2 = S^1 (aynı ajan, karakter karakter) 0/2700, H04 S^1 = S^0 3/2700; > %10 = yeni tur modele ulaşmıyor/kopyalanıyor şüphesi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_P",
+     "alt": 0,
+     "ust": 160000,
+     "kaynak": "kart §6 Kapı 0/1: P = sayaç + bekleyen zorunlu (ek-test, H09 c̄×kalan×1.02) + kalan H10×1.02 > 160 000 → DUR ve kullanıcıya sor (konu.md (d))"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_token_sayac",
+     "alt": 0,
+     "ust": 248000000,
+     "kaynak": "kart §6: token sayacı + kalan > 300 M → DUR; kalan H10 token üst ucu 52 M → sayaç ≤ 248 M"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 600
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "DUMAN-b — smoke20 × S0, R3 hücreleri kendi R2 dumanı üzerinde (kart §6 kademeli akış 2): h10-h04-R3-duman (80), h10-h06-R3-duman (60). Kaynak = aynı kuyruktaki h10-*-R2-duman koşumu (rc=0, aşama-1 kapısından geçmiş).",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 2
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h04-R3-duman",
+     "alt": 0.5,
+     "ust": 1.0,
+     "kaynak": "kaba bozulma dedektörü (kaynak R2 dumanı; H04/H06 R1 dumanları 20/20)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h06-R3-duman",
+     "alt": 0.5,
+     "ust": 1.0,
+     "kaynak": "kaba bozulma dedektörü (kaynak R2 dumanı; H04/H06 R1 dumanları 20/20)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kalıcı API hatası > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §1.4 kopya/tek-değişken/seed/H04 Critic^t girdisi denetimi (izgara_kos.denetle)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kart_cagri_sapma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §5: H01/H06 3(R+1), H04 3+4R çağrı/problem"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: son karar None > %2"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.02,
+     "kaynak": "kart §0: yeni turda finish_reason=length > %1 (Solver)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: yeni turda length > %1 (Critic, ayrı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_verdict_none_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: VERDICT ayrıştırılamayan Critic çağrısı > %5"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kopya_bayt_esit_degil_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kopyalanan turlar (H04 Critic^{≤R−1} dahil) bayt eşit değil > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tek_degisken_orani",
+     "alt": 1.0,
+     "ust": 1.0,
+     "kaynak": "kart §0/§1.4: rol bloğu çıkarılınca Du mesajına bayt eşitlik < %100"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "rol_blogu_hatali_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §7: rol bloğu turda tam bir kez"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maske_kacak_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: H04 Solver mesajında maskelenmemiş dayanaksız sayı > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "seed_hata_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0/§1.5: seed formülü dışı ya da çakışan seed > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "girdi_token_32k_asan_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: girdi token > 32 000 (bağlam bekçisi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "yeni_tur_onceki_ayni_icerik_orani",
+     "alt": 0.0,
+     "ust": 0.1,
+     "kaynak": "plasebo yakalayıcı: H01 kaydında S^2 = S^1 (aynı ajan, karakter karakter) 0/2700, H04 S^1 = S^0 3/2700; > %10 = yeni tur modele ulaşmıyor/kopyalanıyor şüphesi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_P",
+     "alt": 0,
+     "ust": 160000,
+     "kaynak": "kart §6 Kapı 0/1: P = sayaç + bekleyen zorunlu (ek-test, H09 c̄×kalan×1.02) + kalan H10×1.02 > 160 000 → DUR ve kullanıcıya sor (konu.md (d))"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_token_sayac",
+     "alt": 0,
+     "ust": 248000000,
+     "kaynak": "kart §6: token sayacı + kalan > 300 M → DUR; kalan H10 token üst ucu 52 M → sayaç ≤ 248 M"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 600
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "ÖN-UÇUŞ-a — val300[0:40] × S0 (nihai S0 kaydının parçası): h10-h01-R3-onucus (120), h10-h04-R2-onucus (160), h10-h06-R2-onucus (120). Mekanik kill listesi + E-kapısı + bütçe Kapı 1 (butce_P).",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h01-R3-onucus",
+     "alt": 0.9,
+     "ust": 1.0,
+     "kaynak": "H01/H04 kartı ön-uçuş E-kapısı val300[0:40] ∈ [0.90, 1.00] (tur2 ile aynı dilim); kaynaklar bu dilimde H01 t1/t2 39/40, H04 t1 39/40, H06 t1 39/40"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h04-R2-onucus",
+     "alt": 0.9,
+     "ust": 1.0,
+     "kaynak": "H01/H04 kartı ön-uçuş E-kapısı val300[0:40] ∈ [0.90, 1.00] (tur2 ile aynı dilim); kaynaklar bu dilimde H01 t1/t2 39/40, H04 t1 39/40, H06 t1 39/40"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h06-R2-onucus",
+     "alt": 0.9,
+     "ust": 1.0,
+     "kaynak": "H01/H04 kartı ön-uçuş E-kapısı val300[0:40] ∈ [0.90, 1.00] (tur2 ile aynı dilim); kaynaklar bu dilimde H01 t1/t2 39/40, H04 t1 39/40, H06 t1 39/40"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_vs_ebeveyn",
+     "alt": -0.075,
+     "ust": 0.075,
+     "kaynak": "kart §6 akış 3 E-kapısı: |acc(rol,R) − acc(rol,R−1)| ≤ 3 problem/40 (ihlal → vaka okuma/teşhis; arıza yoksa devam, ihlal raporlanır)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kalıcı API hatası > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §1.4 kopya/tek-değişken/seed/H04 Critic^t girdisi denetimi (izgara_kos.denetle)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kart_cagri_sapma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §5: H01/H06 3(R+1), H04 3+4R çağrı/problem"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.02,
+     "kaynak": "kart §0: son karar None > %2"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "kart §0: yeni turda finish_reason=length > %1 (Solver)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "kart §0: yeni turda length > %1 (Critic, ayrı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_verdict_none_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: VERDICT ayrıştırılamayan Critic çağrısı > %5"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kopya_bayt_esit_degil_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kopyalanan turlar (H04 Critic^{≤R−1} dahil) bayt eşit değil > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tek_degisken_orani",
+     "alt": 1.0,
+     "ust": 1.0,
+     "kaynak": "kart §0/§1.4: rol bloğu çıkarılınca Du mesajına bayt eşitlik < %100"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "rol_blogu_hatali_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §7: rol bloğu turda tam bir kez"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maske_kacak_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: H04 Solver mesajında maskelenmemiş dayanaksız sayı > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "seed_hata_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0/§1.5: seed formülü dışı ya da çakışan seed > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "girdi_token_32k_asan_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: girdi token > 32 000 (bağlam bekçisi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "yeni_tur_onceki_ayni_icerik_orani",
+     "alt": 0.0,
+     "ust": 0.1,
+     "kaynak": "plasebo yakalayıcı: H01 kaydında S^2 = S^1 (aynı ajan, karakter karakter) 0/2700, H04 S^1 = S^0 3/2700; > %10 = yeni tur modele ulaşmıyor/kopyalanıyor şüphesi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_P",
+     "alt": 0,
+     "ust": 160000,
+     "kaynak": "kart §6 Kapı 0/1: P = sayaç + bekleyen zorunlu (ek-test, H09 c̄×kalan×1.02) + kalan H10×1.02 > 160 000 → DUR ve kullanıcıya sor (konu.md (d))"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_token_sayac",
+     "alt": 0,
+     "ust": 248000000,
+     "kaynak": "kart §6: token sayacı + kalan > 300 M → DUR; kalan H10 token üst ucu 52 M → sayaç ≤ 248 M"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 900
+    }
+   ]
+  },
+  "4": {
+   "aciklama": "ÖN-UÇUŞ-b — val300[0:40] × S0, R3 hücreleri kendi R2 ön-uçuşu üzerinde: h10-h04-R3-onucus (160), h10-h06-R3-onucus (120).",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 2
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h04-R3-onucus",
+     "alt": 0.9,
+     "ust": 1.0,
+     "kaynak": "ön-uçuş E-kapısı val300[0:40] ∈ [0.90, 1.00] (H01/H04 kartı; kaynak dilimde 39/40)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h06-R3-onucus",
+     "alt": 0.9,
+     "ust": 1.0,
+     "kaynak": "ön-uçuş E-kapısı val300[0:40] ∈ [0.90, 1.00] (H01/H04 kartı; kaynak dilimde 39/40)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_vs_ebeveyn",
+     "alt": -0.075,
+     "ust": 0.075,
+     "kaynak": "kart §6 akış 3 E-kapısı: |acc(rol,R) − acc(rol,R−1)| ≤ 3 problem/40 (ihlal → vaka okuma/teşhis; arıza yoksa devam, ihlal raporlanır)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kalıcı API hatası > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §1.4 kopya/tek-değişken/seed/H04 Critic^t girdisi denetimi (izgara_kos.denetle)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kart_cagri_sapma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §5: H01/H06 3(R+1), H04 3+4R çağrı/problem"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.02,
+     "kaynak": "kart §0: son karar None > %2"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "kart §0: yeni turda finish_reason=length > %1 (Solver)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "kart §0: yeni turda length > %1 (Critic, ayrı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_verdict_none_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: VERDICT ayrıştırılamayan Critic çağrısı > %5"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kopya_bayt_esit_degil_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kopyalanan turlar (H04 Critic^{≤R−1} dahil) bayt eşit değil > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tek_degisken_orani",
+     "alt": 1.0,
+     "ust": 1.0,
+     "kaynak": "kart §0/§1.4: rol bloğu çıkarılınca Du mesajına bayt eşitlik < %100"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "rol_blogu_hatali_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §7: rol bloğu turda tam bir kez"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maske_kacak_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: H04 Solver mesajında maskelenmemiş dayanaksız sayı > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "seed_hata_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0/§1.5: seed formülü dışı ya da çakışan seed > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "girdi_token_32k_asan_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: girdi token > 32 000 (bağlam bekçisi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "yeni_tur_onceki_ayni_icerik_orani",
+     "alt": 0.0,
+     "ust": 0.1,
+     "kaynak": "plasebo yakalayıcı: H01 kaydında S^2 = S^1 (aynı ajan, karakter karakter) 0/2700, H04 S^1 = S^0 3/2700; > %10 = yeni tur modele ulaşmıyor/kopyalanıyor şüphesi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_P",
+     "alt": 0,
+     "ust": 160000,
+     "kaynak": "kart §6 Kapı 0/1: P = sayaç + bekleyen zorunlu (ek-test, H09 c̄×kalan×1.02) + kalan H10×1.02 > 160 000 → DUR ve kullanıcıya sor (konu.md (d))"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_token_sayac",
+     "alt": 0,
+     "ust": 248000000,
+     "kaynak": "kart §6: token sayacı + kalan > 300 M → DUR; kalan H10 token üst ucu 52 M → sayaç ≤ 248 M"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 900
+    }
+   ]
+  },
+  "5": {
+   "aciklama": "TAM-a — val300 × {S0 --offset 40, S1, S2}: h10-h01-R3, h10-h04-R2, h10-h06-R2 (kaynak: sabit H01/H04/H06 kayıtları, seed S ↔ seed S). Mekanik kurallar + seed başına aralık/görülmemiş-iyi. Kapı geçilmeden R3 tam koşumları başlamaz (kart §6 akış 4).",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 9
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h01-R3",
+     "alt": 0.9,
+     "ust": 0.9967,
+     "kaynak": "alt: kaba bozulma (tur2 ile aynı); üst: CoT val ort. 0.9733 + 2.34 = oracle@30 0.9967 = kart 'hücre − CoT > +2.34 → İNCELE' (3-seed ortalaması; S0 = offset-40 parçası)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h04-R2",
+     "alt": 0.9,
+     "ust": 0.9967,
+     "kaynak": "alt: kaba bozulma (tur2 ile aynı); üst: CoT val ort. 0.9733 + 2.34 = oracle@30 0.9967 = kart 'hücre − CoT > +2.34 → İNCELE' (3-seed ortalaması; S0 = offset-40 parçası)"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h06-R2",
+     "alt": 0.9,
+     "ust": 0.9967,
+     "kaynak": "alt: kaba bozulma (tur2 ile aynı); üst: CoT val ort. 0.9733 + 2.34 = oracle@30 0.9967 = kart 'hücre − CoT > +2.34 → İNCELE' (3-seed ortalaması; S0 = offset-40 parçası)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_vs_ebeveyn",
+     "alt": -0.05,
+     "ust": 0.0099,
+     "kaynak": "üst: kart görülmemiş-iyi (val300 yapısal) 'Δ(rol,R) − Δ(rol,R−1) > +1.0 (tek ek turdan ≥ 3 net problem/seed)' → İNCELE (seed başına; S0 parçası 260 problemde 3/260 = 0.0115 de yakalanır); alt: kaba bozulma — Choi 2025 Tablo 1 Qwen T2→T3 −3.3, Bertalanič 2026 Ministral R1→R2 −9.4 (GSM-Hard); −5.0 puan"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_vs_R1",
+     "alt": -0.05,
+     "ust": 0.0199,
+     "kaynak": "üst: kart görülmemiş-iyi, iki ek turda tur başına > +1.0 (R3: ≥ 6 net problem/seed); alt: kaba bozulma −5.0 puan (çıpa §4(a) tur eğrisi düz/negatif)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kalıcı API hatası > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §1.4 kopya/tek-değişken/seed/H04 Critic^t girdisi denetimi (izgara_kos.denetle)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kart_cagri_sapma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §5: H01/H06 3(R+1), H04 3+4R çağrı/problem"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.02,
+     "kaynak": "kart §0: son karar None > %2"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "kart §0: yeni turda finish_reason=length > %1 (Solver)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "kart §0: yeni turda length > %1 (Critic, ayrı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_verdict_none_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: VERDICT ayrıştırılamayan Critic çağrısı > %5"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kopya_bayt_esit_degil_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kopyalanan turlar (H04 Critic^{≤R−1} dahil) bayt eşit değil > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tek_degisken_orani",
+     "alt": 1.0,
+     "ust": 1.0,
+     "kaynak": "kart §0/§1.4: rol bloğu çıkarılınca Du mesajına bayt eşitlik < %100"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "rol_blogu_hatali_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §7: rol bloğu turda tam bir kez"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maske_kacak_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: H04 Solver mesajında maskelenmemiş dayanaksız sayı > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "seed_hata_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0/§1.5: seed formülü dışı ya da çakışan seed > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "girdi_token_32k_asan_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: girdi token > 32 000 (bağlam bekçisi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "yeni_tur_onceki_ayni_icerik_orani",
+     "alt": 0.0,
+     "ust": 0.1,
+     "kaynak": "plasebo yakalayıcı: H01 kaydında S^2 = S^1 (aynı ajan, karakter karakter) 0/2700, H04 S^1 = S^0 3/2700; > %10 = yeni tur modele ulaşmıyor/kopyalanıyor şüphesi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_P",
+     "alt": 0,
+     "ust": 160000,
+     "kaynak": "kart §6 Kapı 0/1: P = sayaç + bekleyen zorunlu (ek-test, H09 c̄×kalan×1.02) + kalan H10×1.02 > 160 000 → DUR ve kullanıcıya sor (konu.md (d))"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_token_sayac",
+     "alt": 0,
+     "ust": 248000000,
+     "kaynak": "kart §6: token sayacı + kalan > 300 M → DUR; kalan H10 token üst ucu 52 M → sayaç ≤ 248 M"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 2700
+    }
+   ]
+  },
+  "6": {
+   "aciklama": "TAM-b — val300 × {S0 --offset 40, S1, S2}: h10-h04-R3, h10-h06-R3 (kaynak: aynı seed'in aşama-5 R2 koşumu, aynı kuyruk). Son aşama: kuyruk kapıyı otomatik koşmaz; tahlilci/şef elle koşar, ardından scripts/izgara_analiz.py BİR KEZ.",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 6
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h04-R3",
+     "alt": 0.9,
+     "ust": 0.9967,
+     "kaynak": "alt: kaba bozulma; üst: oracle@30 0.9967 (kart 'hücre − CoT > +2.34 → İNCELE')"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h10-h06-R3",
+     "alt": 0.9,
+     "ust": 0.9967,
+     "kaynak": "alt: kaba bozulma; üst: oracle@30 0.9967 (kart 'hücre − CoT > +2.34 → İNCELE')"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_vs_ebeveyn",
+     "alt": -0.05,
+     "ust": 0.0099,
+     "kaynak": "üst: kart görülmemiş-iyi (val300 yapısal) 'Δ(rol,R) − Δ(rol,R−1) > +1.0 (tek ek turdan ≥ 3 net problem/seed)' → İNCELE (seed başına; S0 parçası 260 problemde 3/260 = 0.0115 de yakalanır); alt: kaba bozulma — Choi 2025 Tablo 1 Qwen T2→T3 −3.3, Bertalanič 2026 Ministral R1→R2 −9.4 (GSM-Hard); −5.0 puan"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "delta_vs_R1",
+     "alt": -0.05,
+     "ust": 0.0199,
+     "kaynak": "üst: kart görülmemiş-iyi, iki ek turda tur başına > +1.0 (R3: ≥ 6 net problem/seed); alt: kaba bozulma −5.0 puan (çıpa §4(a) tur eğrisi düz/negatif)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kalıcı API hatası > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §1.4 kopya/tek-değişken/seed/H04 Critic^t girdisi denetimi (izgara_kos.denetle)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kart_cagri_sapma",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §5: H01/H06 3(R+1), H04 3+4R çağrı/problem"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.02,
+     "kaynak": "kart §0: son karar None > %2"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "kart §0: yeni turda finish_reason=length > %1 (Solver)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_kirpildi_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "kart §0: yeni turda length > %1 (Critic, ayrı)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "critic_verdict_none_orani_yeni",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "kart §0: VERDICT ayrıştırılamayan Critic çağrısı > %5"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kopya_bayt_esit_degil_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: kopyalanan turlar (H04 Critic^{≤R−1} dahil) bayt eşit değil > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "tek_degisken_orani",
+     "alt": 1.0,
+     "ust": 1.0,
+     "kaynak": "kart §0/§1.4: rol bloğu çıkarılınca Du mesajına bayt eşitlik < %100"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "rol_blogu_hatali_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §7: rol bloğu turda tam bir kez"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maske_kacak_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: H04 Solver mesajında maskelenmemiş dayanaksız sayı > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "seed_hata_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0/§1.5: seed formülü dışı ya da çakışan seed > 0"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "girdi_token_32k_asan_n",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "kart §0: girdi token > 32 000 (bağlam bekçisi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "yeni_tur_onceki_ayni_icerik_orani",
+     "alt": 0.0,
+     "ust": 0.1,
+     "kaynak": "plasebo yakalayıcı: H01 kaydında S^2 = S^1 (aynı ajan, karakter karakter) 0/2700, H04 S^1 = S^0 3/2700; > %10 = yeni tur modele ulaşmıyor/kopyalanıyor şüphesi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_P",
+     "alt": 0,
+     "ust": 160000,
+     "kaynak": "kart §6 Kapı 0/1: P = sayaç + bekleyen zorunlu (ek-test, H09 c̄×kalan×1.02) + kalan H10×1.02 > 160 000 → DUR ve kullanıcıya sor (konu.md (d))"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "butce_token_sayac",
+     "alt": 0,
+     "ust": 248000000,
+     "kaynak": "kart §6: token sayacı + kalan > 300 M → DUR; kalan H10 token üst ucu 52 M → sayaç ≤ 248 M"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 2700
+    }
+   ]
+  }
+ }
+}

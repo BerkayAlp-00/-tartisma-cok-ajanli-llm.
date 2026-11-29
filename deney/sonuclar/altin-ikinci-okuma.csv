@@ -1,0 +1,15 @@
+id,altin,ikinci_okuyucu_cevap,altin_etiketi,ikinci_supheli,makul_yanlis_pred,birinci_suphe,birinci_supheli,uyum,gerekce
+train-1969,21,21,DOGRU,0,-,-,0,1,"Steve aldıktan sonra 32-7=25, başlangıç 21. 29 (25+4) yön hatası; makul değil."
+train-201,10,10,DOGRU,0,14 (zayıf),-,0,1,"14+14+42=70, 70/7=10. 14, 'aynı sayı'yı haftalık okuyan (14+42+42=98) zorlama bir okuma; 11 makul değil."
+train-2651,91,91,DOGRU,0,-,-,0,1,"35/5=7 bileme, 7*13=91 ağaç. 90 makul değil."
+train-3515,7200,7200,DOGRU,0,-,-,0,1,"Karşılaştırmalı üstünlük: Hugo küçük (3s), Tom orta (4s); iki taraf tam 7200 s'de dengelenir, LP optimumu. 'both' kelimesi 'either' anlamında; 0.83/4320/1800 olurlu değil."
+train-4834,150,150,DOGRU,0,151.5 (zayıf),zayif,1,0,"600 in / 6 in = 100 basamak, 1.5 ft -> 150. 101 basamaklı çit direği okuması (151.5) savunulabilir ama altın baskın."
+train-5458,172,172,DOGRU,0,-,orta,1,0,"Varil = 2*20+3 = 43, 4*43=172. 'large cask' ile 'a cask' aynı kabul edilir; 192 hiçbir doğal okumaya karşılık gelmiyor."
+train-5502,240,240,DOGRU,0,-,-,0,1,"80 roman, yazı kitaplarının yarısı -> 160; toplam 240. 120 ilişkiyi ters kurar."
+train-5515,270,105,BELIRSIZ,1,105 (güçlü),guclu,1,1,'each kid waits 2 minutes … 15 seconds' kişi başı bekleme diyor: 120-15=105. Altın kuyruk toplamı (360-90) okuması metinde dayanaksız; altın büyük olasılıkla yanlış/muğlak.
+train-5520,2100,2400,BELIRSIZ,1,2400 (güçlü),orta,1,1,Harcanan para literal 1500+300+600=2400. Altın eski kartın 300$ değerini düşüyor (fark ödemesi) ama soru bunu söylemiyor.
+train-5599,184,184?,BELIRSIZ,1,264 (orta),guclu,1,1,"Soru bozuk: iki kez 'walks', 'jogged' tanımsız. Altın ilk 'walks'ı 'jogs' sayar (184). 'jogged'=ran okumasıyla 40+24+200=264 de üretilebilir."
+train-5776,7,7,DOGRU,0,10.5 (zayıf),zayif,1,0,"16/2=8 uygulama (0,2,…,14. saat), 24 oz, 2 şişe, 7$. 9 uygulama (16. saatte de) gereksiz; 10.5 zayıf çit direği."
+train-6058,6,6,DOGRU,0,-,-,0,1,"Örtük varsayım: her misafir 1 parça (28 misafir). 24*2=48 kepçe, 6 kova. 7, 'all but 4'ü yok sayar."
+train-6286,27201,27201,DOGRU,0,27200 (zayıf),zayif,1,0,Soru açıkça 'including the queen' diyor ve 12500 'kraliçenin arıları'; +1 doğru. 27200 tuzağı kaçırma.
+train-6998,4,4,BELIRSIZ,1,7 (güçlü),-,0,0,Kalan 120 sayfa/30 = 4 saat. 'For how many hours will she be reading the book' toplam süre (210/30=7) olarak da okunabilir.

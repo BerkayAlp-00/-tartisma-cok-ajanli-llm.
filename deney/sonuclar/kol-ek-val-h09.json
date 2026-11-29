@@ -1,0 +1,10 @@
+{
+ "val300": {
+  "H07": {"tip": "cot", "ad": "H07 ToT (Hulbert tek istem; ek rakip kolu, test sonrası eklendi)",
+          "runs": {"0": "runs/20261021-180754_h07-tot_s0", "1": "runs/20261021-180940_h07-tot_s1", "2": "runs/20261021-181204_h07-tot_s2"}},
+  "H08": {"tip": "judge", "kaynak": "H04", "ad": "H08 tam mimari (H04 tur-1 + Judge; ek birleşim kolu, test sonrası eklendi; ek-val-v2)",
+          "runs": {"0": "runs/20261024-023037_h08_s0", "1": "runs/20261024-023202_h08_s1", "2": "runs/20261024-023333_h08_s2"}},
+  "H09": {"tip": "react", "ad": "H09 ReAct (LangChain zero-shot-react + Calculator; ARAÇLI ek rakip kolu, test sonrası eklendi; baglam = gözlemler, §11.6)",
+          "runs": {"0": "runs/20261024-032130_h09-react_s0", "1": "runs/20261024-032227_h09-react_s1", "2": "runs/20261024-032320_h09-react_s2"}}
+ }
+}

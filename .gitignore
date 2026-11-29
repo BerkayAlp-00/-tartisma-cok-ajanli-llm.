@@ -1,0 +1,19 @@
+# Sanal ortam ve önbellekler
+deney/env/.venv/
+__pycache__/
+*.pyc
+
+# Kurulumda indirilen üçüncü taraf deposu
+deney/rakip/llm_multiagent_debate/
+
+# Ham koşum kayıtları ayrı arşivde (README §8)
+deney/runs/
+deney/sonuclar/_kuru-kosu/
+deney/sonuclar/_kuru-kosu-ek/
+coklu_model/calisma/
+coklu_model/kos_hepsi.log
+
+# Gizli bilgiler
+.env
+*.key
+api_key

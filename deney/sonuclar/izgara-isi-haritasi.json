@@ -1,0 +1,183 @@
+{
+ "isi_haritasi": {
+  "h01-R1": {
+   "panelA_puan_vs_cot": -0.11,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.22,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": false,
+   "metin_acc": "0.9722 ± 0.0019",
+   "metin_delta_R1": null
+  },
+  "h01-R2": {
+   "panelA_puan_vs_cot": 0.0,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.33,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": false,
+   "metin_acc": "0.9733 ± 0.0033",
+   "metin_delta_R1": "+0.11 [-0.22, +0.44]"
+  },
+  "h01-R3": {
+   "panelA_puan_vs_cot": -0.11,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.33,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": true,
+   "metin_acc": "0.9722 ± 0.0019",
+   "metin_delta_R1": "+0.00 [-0.33, +0.33]"
+  },
+  "h04-R1": {
+   "panelA_puan_vs_cot": 0.11,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.11,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": false,
+   "metin_acc": "0.9744 ± 0.0019",
+   "metin_delta_R1": null
+  },
+  "h04-R2": {
+   "panelA_puan_vs_cot": 0.0,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.22,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": true,
+   "metin_acc": "0.9733 ± 0.0000",
+   "metin_delta_R1": "-0.11 [-0.33, +0.00]"
+  },
+  "h04-R3": {
+   "panelA_puan_vs_cot": -0.11,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.33,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": true,
+   "metin_acc": "0.9722 ± 0.0019",
+   "metin_delta_R1": "-0.22 [-0.56, +0.00]"
+  },
+  "h06-R1": {
+   "panelA_puan_vs_cot": -0.11,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.22,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": false,
+   "metin_acc": "0.9722 ± 0.0019",
+   "metin_delta_R1": null
+  },
+  "h06-R2": {
+   "panelA_puan_vs_cot": -0.11,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.33,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": true,
+   "metin_acc": "0.9722 ± 0.0019",
+   "metin_delta_R1": "+0.00 [-0.44, +0.44]"
+  },
+  "h06-R3": {
+   "panelA_puan_vs_cot": -0.11,
+   "panelA_kirpildi": false,
+   "panelB_puan_vs_sc_kt": -0.33,
+   "panelB_kirpildi": false,
+   "panelB_k_t_ge30": true,
+   "metin_acc": "0.9722 ± 0.0019",
+   "metin_delta_R1": "+0.00 [-0.44, +0.44]"
+  }
+ },
+ "panelC": {
+  "h01": {
+   "R": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "seed": {
+    "0": [
+     0.9767,
+     0.9733,
+     0.9733,
+     0.9733
+    ],
+    "1": [
+     0.9733,
+     0.9733,
+     0.9767,
+     0.9733
+    ],
+    "2": [
+     0.9733,
+     0.97,
+     0.97,
+     0.97
+    ]
+   }
+  },
+  "h04": {
+   "R": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "seed": {
+    "0": [
+     0.9767,
+     0.9767,
+     0.9733,
+     0.9733
+    ],
+    "1": [
+     0.9733,
+     0.9733,
+     0.9733,
+     0.97
+    ],
+    "2": [
+     0.9733,
+     0.9733,
+     0.9733,
+     0.9733
+    ]
+   }
+  },
+  "h06": {
+   "R": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "seed": {
+    "0": [
+     0.9767,
+     0.9733,
+     0.9733,
+     0.9733
+    ],
+    "1": [
+     0.9733,
+     0.9733,
+     0.9733,
+     0.9733
+    ],
+    "2": [
+     0.9733,
+     0.97,
+     0.97,
+     0.97
+    ]
+   }
+  }
+ },
+ "panelC_ref": {
+  "CoT": 0.9733,
+  "SC-3": 0.9744
+ },
+ "olcek": {
+  "panelA_B_puan": [
+   -1.0,
+   1.0
+  ],
+  "merkez": 0.0,
+  "referans_cot": 0.9733
+ }
+}

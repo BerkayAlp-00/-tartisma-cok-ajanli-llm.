@@ -1,0 +1,57 @@
+{
+ "_aciklama": "ÖN-KAYIT (deney-yürütücü, 2026-10-20; H01/H02/H03 kartlarından (mtime 17:16–17:18) SONRA, kuyruk tur1 satırlarından ve hiçbir tur1 koşumundan ÖNCE yazıldı; sonradan DEĞİŞTİRİLMEZ). Kuyruk tur1 = H01 Du tartışması (varyantlar/h01-du-debate/varyant_kos.py; 3 Solver, tur-0 cot-v1, Du construct_message, tam geçmiş, R=2 kaydı, ANA KARAR karar_cogunluk^1), ministral-8b-2512, T=0.7 top_p=0.95 max_tokens=4096. Varyant adları: h01-duman (aşama 1, smoke20 S=0), h01-onucus (aşama 2, val300[0:40] S=0), h01 (aşama 3, val300 × S=0,1,2; ebeveyn baseline s0/s1/s2). H02/H03 ek koşum istemez (kayıttan, varyantlar/h02-h03-hesap). Foreground duman 20261020-172944_h01-duman_s0 kuyruk dışıdır (config.kuyruk=null) ve bu kapıya girmez. MEKANİK KURALLAR = H01 kartı 'Öldürme kuralı' mekanik bölümü birebir: son karar None oranı ≤ %2 (none_orani), tur-1 finish_reason=length ≤ %1 (kirpildi_orani_t1; CoT tabanı %0.33), kalıcı API hatası 0 (n_hata), tur-1 girdisinde diğer ajanın content'i eksik / kendi content'i 'diğer' olarak verilmiş = 0 (n_kayit_denetim_hata; du_cekirdek.kayit_denetle), ayrıca yanıt modeli pinli kimlikten farklı = 0 (n_model_uyumsuz) ve kart bütçesi 9 çağrı/problem (cagri_per_problem). AŞAMA 1 İSTİSNASI: smoke20'de tur-1 = 60 çağrı → tek kırpılma %1.67 olur; kartın %1 kuralı ön-uçuş ve tam koşum içindir, aşama 1'de ≤1 olay (ust 0.02) kod yolu denetimidir. ARALIK GEREKÇELERİ: aşama 2 [0.90, 1.00] = H01 kartı 'Uygulama notu' ön-uçuş E-kapısı önerisi (val300[0:40]; CoT s0/s1/s2 bu dilimde 40/38/38); |acc_t1 − acc_t0| ≤ 3 problem/40 = 0.075 (aynı öneri); Δ(H01 − CoT s0, aynı 40 problem) ∈ [−0.075, +0.075]: kart beklenen etki [−1.0, +0.7] puan (val300), 40 problemde ±3 problem bu bandın ve CoT seed'leri arası farkın (dilimde 2 problem) üstü → ters yön sinyali. Aşama 3 [0.90, 0.9967]: alt 0.90 = kart ön-uçuş kapısı alt ucu (CoT 0.9733 − 7.3 puan; literatürde Ministral 3 8B debate − tek ajan −4.0 (Bertalanič & Fortuna 2026, GSM-Hard) ve −11.4 (Hu ve ark. 2026, 960 token sınırı) — bizde 4096 token; kaba bozulma dedektörü, karar kuralı DEĞİL); üst 0.9967 = CoT 3-seed ort. 0.9733 + 2.34 puan = val300 oracle@30 (sonuclar/hata-analizi-sayilar.json tavan.oracle30) → H01 kartı 'görülmemiş kadar iyi' yapısal denetim eşiği 'H01 − CoT > +2.34 → İNCELE' ile özdeş (3-seed ortalaması üzerinden). 'tavan' kuralı (referans baseline) belgeleme amaçlıdır: baseline koşumları k3-baseline-v2 kuyruğunda olduğu için beklenti_kontrol bu kuyrukta 'veri yok' UYARISI verir; etkin denetim aralik üst sınırıdır. Literatür eşikleri (H01 − SC_eşit > +3.0, H01 − CoT > +8.0) tahlilcinin leaderboard/metrikler denetimindedir. Aşama 2 tek seed (kart bütçesi: ön-uçuş val300[0:40] × S=0); farkli_seedler_farkli aşama 3'te.",
+ "metrik": "val_accuracy",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — smoke20 × S=0 (180 çağrı): kod yolu, API, tam geçmiş, Du mesajı, kayıt denetimi",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "aralik", "varyant": "h01-duman", "alt": 0.5, "ust": 1.0, "kaynak": "metrik tanımı [0,1]; alt 0.50 kaba bozulma dedektörü (CoT smoke20 seed 0 = 20/20; k3-baseline-v2 duman)"},
+    {"tur": "min_kosum", "n": 1},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 9, "ust": 9},
+    {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 600}
+   ]
+  },
+  "2": {
+   "aciklama": "ÖN-UÇUŞ — val300[0:40] × S=0 (360 çağrı); kartın mekanik kuralları + E-kapısı (yön/büyüklük)",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "kollar_farkli"},
+    {"tur": "aralik", "varyant": "h01-onucus", "alt": 0.90, "ust": 1.0, "kaynak": "H01 kartı Uygulama notu: ön-uçuş E-kapısı val300[0:40] doğruluğu ∈ [0.90, 1.00]; CoT bu dilimde s0/s1/s2 = 40/38/38"},
+    {"tur": "ikincil_aralik", "metrik": "abs_fark_t1_t0", "alt": 0.0, "ust": 0.075},
+    {"tur": "ikincil_aralik", "metrik": "val_delta_vs_cot_eslesik", "alt": -0.075, "ust": 0.075},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 9, "ust": 9},
+    {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.01},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 900}
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — val300 × S=0,1,2 (8100 çağrı; ebeveyn CoT seed S); mekanik kurallar tekrar + aralık/tavan",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "farkli_seedler_farkli"},
+    {"tur": "kollar_farkli"},
+    {"tur": "min_kosum", "n": 3},
+    {"tur": "aralik", "varyant": "h01", "alt": 0.90, "ust": 0.9967, "kaynak": "alt: H01 kartı ön-uçuş kapısı alt ucu (kaba bozulma; Ministral debate−tek ajan literatürde −4.0 Bertalanič&Fortuna 2026, −11.4 Hu ve ark. 2026 960-token); üst: CoT ort 0.9733 + 2.34 = val300 oracle@30 0.9967 (hata-analizi-sayilar.json tavan) = H01 kartı yapısal denetim eşiği 'H01 − CoT > +2.34 → İNCELE'"},
+    {"tur": "tavan", "varyant": "h01", "referans": "baseline", "en_cok": 0.0234, "kaynak": "H01 kartı 'Literatürde görülmemiş kadar iyi eşiği': H01 − CoT > +2.34 (oracle@30 tavanının ötesi) → İNCELE; baseline bu kuyrukta değil → bu kural UYARI (veri yok) verir, etkin denetim yukarıdaki aralık üst sınırı"},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 9, "ust": 9},
+    {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.01},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 3600}
+   ]
+  }
+ }
+}

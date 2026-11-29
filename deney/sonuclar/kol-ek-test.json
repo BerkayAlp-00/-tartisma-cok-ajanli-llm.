@@ -1,0 +1,72 @@
+{
+ "val300": {
+  "H07": {
+   "tip": "cot",
+   "ad": "H07 ToT (Hulbert tek istem; ek rakip kolu, test sonrası eklendi)",
+   "runs": {
+    "0": "runs/20261021-180754_h07-tot_s0",
+    "1": "runs/20261021-180940_h07-tot_s1",
+    "2": "runs/20261021-181204_h07-tot_s2"
+   }
+  },
+  "H08": {
+   "tip": "judge",
+   "kaynak": "H04",
+   "ad": "H08 tam mimari (H04 tur-1 + Judge; ek birleşim kolu, test sonrası eklendi; ek-val-v2)",
+   "runs": {
+    "0": "runs/20261024-023037_h08_s0",
+    "1": "runs/20261024-023202_h08_s1",
+    "2": "runs/20261024-023333_h08_s2"
+   }
+  },
+  "H09": {
+   "tip": "react",
+   "ad": "H09 ReAct (LangChain zero-shot-react + Calculator; ARAÇLI ek rakip kolu, test sonrası eklendi; baglam = gözlemler, §11.6)",
+   "runs": {
+    "0": "runs/20261024-032130_h09-react_s0",
+    "1": "runs/20261024-032227_h09-react_s1",
+    "2": "runs/20261024-032320_h09-react_s2"
+   }
+  }
+ },
+ "test1319": {
+  "H07": {
+   "tip": "cot",
+   "ad": "H07 ToT (Hulbert tek istem; ek rakip kolu, test sonrası eklendi; ikinci açılış)",
+   "runs": {
+    "0": "runs/20261024-080655_h07-tot-test_s0_birlesik",
+    "1": "runs/20261024-080657_h07-tot-test_s1_birlesik",
+    "2": "runs/20261024-080659_h07-tot-test_s2_birlesik"
+   }
+  },
+  "H04-test": {
+   "tip": "du",
+   "t_yildiz": 1,
+   "ad": "H04-test (H01 test tur-0 + Critic + tur-1; H08 ara ürünü; ikinci açılış)",
+   "runs": {
+    "0": "runs/20261024-080655_h04-test_s0_birlesik",
+    "1": "runs/20261024-080657_h04-test_s1_birlesik",
+    "2": "runs/20261024-080659_h04-test_s2_birlesik"
+   }
+  },
+  "H08": {
+   "tip": "judge_birlesik",
+   "kaynak": "H04-test",
+   "ad": "H08 tam mimari (H04-test tur-1 + Judge; ikinci açılış)",
+   "runs": {
+    "0": "runs/20261024-080656_h08-test_s0_birlesik",
+    "1": "runs/20261024-080658_h08-test_s1_birlesik",
+    "2": "runs/20261024-080700_h08-test_s2_birlesik"
+   }
+  },
+  "H09": {
+   "tip": "react",
+   "ad": "H09 ReAct (ARAÇLI; baglam = gözlemler, §11.6; ikinci açılış)",
+   "runs": {
+    "0": "runs/20261024-080656_h09-react-test_s0_birlesik",
+    "1": "runs/20261024-080658_h09-react-test_s1_birlesik",
+    "2": "runs/20261024-080700_h09-react-test_s2_birlesik"
+   }
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "_aciklama": "ÖN-KAYIT (deney-yürütücü, 2026-10-20; notlar/on-kayit-K5.md v1.0'dan (20:05) SONRA, kuyruk/k5-test.jsonl satırlarından ve hiçbir k5-test koşumundan ÖNCE yazıldı; sonradan DEĞİŞTİRİLMEZ). TEST PROTOKOLÜ (on-kayit-K5 §6.2): koşum sırasında doğruluk OKUNMAZ → bu kapıda DOĞRULUK ALANI YOK, aralık/tavan/yön/seed-farkı kuralı YOK; yalnız MEKANİK alanlar. Kapı metriği = cagri_per_problem (rakip_kos'ta k5_test_sarmal.py n_cagri/n olarak ekler; H01'de kayıttan). Bütün k5-test komutları scripts/k5_test_sarmal.py içinden koşar: test kipinde metrics.json yalnız mekanik alanları taşır, doğruluk türevleri test_kilitli.json'a taşınır (H01 varyant_kos.py ve tur2_ortak test_accuracy'yi metrics.json'a yazıyordu; .done/BİLDİRİM.log/izle/leaderboard sızıntısı kapatıldı). Kollar ve çağrı/problem (on-kayit-K5 §1, §7): CoT 1 (rakip_kos --n-ornek 1, S=0,1,2), SC havuzu 10 (rakip_kos --n-ornek 10, P=9,10,11), H01 R=1 6 (varyant_kos --R 1, S=0,1,2). AŞAMALAR: 1 = duman smoke20 (test DIŞI; test komutunun aynısı, --split smoke20): cot-test-duman, sc-havuz-test-duman, h01-test-duman. 2 = test1319[0:40] S=0/P=9 (--limit 40; nihai kaydın parçası, atılmaz, §7): cot-test, sc-havuz-test, h01-test. 3 = CoT tam (S0 --offset 40, S1, S2). 4 = CoT replikasyon kapısı satırı (scripts/k5_replikasyon_kapisi.py; §4.2 ARIZA ⇒ rc=10 ⇒ bu kapı İHLAL ⇒ aşama 5 BAŞLAMAZ; YEŞİL/SARI/KIRMIZI ⇒ devam; ortalama+bant yalnız sonuclar/replikasyon.md ek bölümüne). 5 = SC havuzu (P9 --offset 40, P10, P11) sonra H01 R=1 (S0 --offset 40, S1, S2). Aşama 5 son aşama olduğundan kuyruk kapısı onu otomatik sınamaz; şef bitişte 'beklenti_kontrol.py --kuyruk k5-test --asama 5' koşar. EŞİK KAYNAKLARI: None ≤ %2 ve tur-1 length ≤ %1 = on-kayit-K5 §4.1-F6 ve H01 kartı mekanik öldürme kuralı; CoT length ≤ %1 ve None ≤ %2 = §4.2 ARIZA satırı (aşama 3'te ihlal ⇒ kuyruk aşama 4/5'e geçmez = 'ARIZA ise durulur'). Aşama 2 (40 problem) toleransı: tek olay = 1/40 = 0.025 > %2 olduğundan None üst sınırı 0.025 (≤1 olay/40 problem), CoT/SC örnek düzeyi kırpılma üst sınırı 0.05 (≤2 olay/40; CoT val tabanı %0.33), H01 tur-1 kırpılma 0.01 (≤1 olay/120 çağrı; kuyruk tur1 aşama-2 ile aynı). Aşama 1 smoke20: kırpılma 0.10 (≤2 olay/20; kod yolu denetimi), H01 tur-1 0.02 (≤1/60; kuyruk tur1 aşama-1 istisnası). Ek mekanik alanlar k5_* (k5_test_sarmal.py): test kipinde k5_test_kipi=1, metrics.json'da test_/val_ anahtarı 0, progress.json'da skor alanı 0, test_kilitli.json var (§7 aşama 2 kapısı: 'progress.json'da doğruluk alanı olmaması; CoT/havuz için test_kilitli.json; debate için metrics.json'da val_ anahtarı olmaması'). n: aşama 2 = 40; aşama 3/5 = 1279 (offset 40) veya 1319. Süre üst sınırları kaba asılma dedektörüdür (170 istek/dk; SC tam ≈ 78 dk, H01 R=1 tam ≈ 47 dk, CoT tam ≈ 8 dk).",
+ "metrik": "cagri_per_problem",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — smoke20 (test DIŞI), test komutunun aynısı: CoT S0 (20 çağrı), SC havuzu P9 n_ornek 10 (200), H01 R=1 S0 (120). Kod yolu, sarmal (test dışı kipte no-op + k5_* alanları), çağrı/problem.",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "min_kosum", "n": 3},
+    {"tur": "aralik", "varyant": "cot-test-duman", "alt": 1, "ust": 1, "kaynak": "on-kayit-K5 §1/§7: CoT 1 çağrı/problem"},
+    {"tur": "aralik", "varyant": "sc-havuz-test-duman", "alt": 10, "ust": 10, "kaynak": "on-kayit-K5 §1.1/§7: havuz 10 çağrı/problem"},
+    {"tur": "aralik", "varyant": "h01-test-duman", "alt": 6, "ust": 6, "kaynak": "on-kayit-K5 §1.2/§7: H01 R=1 6 çağrı/problem"},
+    {"tur": "ikincil_aralik", "metrik": "n", "alt": 20, "ust": 20},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani", "alt": 0.0, "ust": 0.10},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kipi", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_test_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kilitli_var", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 900}
+   ]
+  },
+  "2": {
+   "aciklama": "TEST1319[0:40] × S=0 / P=9 (CoT 40, havuz 400, H01 240 çağrı) — test dalının kod yolu (kilit, test1319 yolu, test_ önekleri, sarmal taşıması); DOĞRULUK OKUNMAZ.",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "min_kosum", "n": 3},
+    {"tur": "aralik", "varyant": "cot-test", "alt": 1, "ust": 1, "kaynak": "on-kayit-K5 §7 aşama 2: çağrı/problem"},
+    {"tur": "aralik", "varyant": "sc-havuz-test", "alt": 10, "ust": 10, "kaynak": "on-kayit-K5 §7 aşama 2: çağrı/problem"},
+    {"tur": "aralik", "varyant": "h01-test", "alt": 6, "ust": 6, "kaynak": "on-kayit-K5 §7 aşama 2: çağrı/problem"},
+    {"tur": "ikincil_aralik", "metrik": "n", "alt": 40, "ust": 40},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.025},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.01},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kipi", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kilitli_var", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_test_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_val_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_progress_skor_alani", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 1200}
+   ]
+  },
+  "3": {
+   "aciklama": "T0 CoT tam: S0 [40:] (1279) + S1, S2 (1319). Kapı = §4.2 ARIZA'nın mekanik kısmı (None ≤ %2, length ≤ %1) + sarmal gizliliği; ihlal ⇒ aşama 4/5 başlamaz.",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "min_kosum", "n": 3},
+    {"tur": "aralik", "varyant": "cot-test", "alt": 1, "ust": 1, "kaynak": "on-kayit-K5 §1: CoT 1 çağrı/problem"},
+    {"tur": "ikincil_aralik", "metrik": "n", "alt": 1279, "ust": 1319},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani", "alt": 0.0, "ust": 0.01},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kipi", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kilitli_var", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_test_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_progress_skor_alani", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 3600}
+   ]
+  },
+  "4": {
+   "aciklama": "CoT replikasyon kapısı satırı (k5_replikasyon_kapisi.py): rc≠0 (ARIZA=10, birleştirme hatası=11) ⇒ İHLAL ⇒ aşama 5 başlamaz. Doğruluk bu kapıda yok (k5_ariza 0/1).",
+   "kurallar": [
+    {"tur": "min_kosum", "n": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_ariza", "alt": 0, "ust": 0}
+   ]
+  },
+  "5": {
+   "aciklama": "T1 SC havuzu (P9 [40:], P10, P11; 10 örnek) sonra T2 H01 R=1 (S0 [40:], S1, S2). Son aşama: şef bitişte elle sınar (beklenti_kontrol.py --asama 5).",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "min_kosum", "n": 6},
+    {"tur": "aralik", "varyant": "sc-havuz-test", "alt": 10, "ust": 10, "kaynak": "on-kayit-K5 §1.1: havuz 10 çağrı/problem"},
+    {"tur": "aralik", "varyant": "h01-test", "alt": 6, "ust": 6, "kaynak": "on-kayit-K5 §1.2: H01 R=1 6 çağrı/problem"},
+    {"tur": "ikincil_aralik", "metrik": "n", "alt": 1279, "ust": 1319},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "none_orani", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.01},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kipi", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kilitli_var", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_test_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_val_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_progress_skor_alani", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 9000}
+   ]
+  }
+ }
+}

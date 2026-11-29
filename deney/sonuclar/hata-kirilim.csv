@@ -1,0 +1,171 @@
+tablo,grup,seed,n,n_dogru,n_yanlis,dogruluk,deger,not
+hata_turu,hesap/cebir,0,,,,,0,
+hata_turu,hesap/cebir,1,,,,,1,
+hata_turu,hesap/cebir,2,,,,,0,
+hata_turu,hesap/cebir,birlesik,,,,,1,
+hata_turu,okuma/yorum (kurulum),0,,,,,4,
+hata_turu,okuma/yorum (kurulum),1,,,,,6,
+hata_turu,okuma/yorum (kurulum),2,,,,,5,
+hata_turu,okuma/yorum (kurulum),birlesik,,,,,15,
+hata_turu,birim/yuvarlama,0,,,,,0,
+hata_turu,birim/yuvarlama,1,,,,,0,
+hata_turu,birim/yuvarlama,2,,,,,0,
+hata_turu,birim/yuvarlama,birlesik,,,,,0,
+hata_turu,kırpılma (4096 tok),0,,,,,1,
+hata_turu,kırpılma (4096 tok),1,,,,,0,
+hata_turu,kırpılma (4096 tok),2,,,,,1,
+hata_turu,kırpılma (4096 tok),birlesik,,,,,2,
+hata_turu,cevap çıkarma,0,,,,,0,
+hata_turu,cevap çıkarma,1,,,,,0,
+hata_turu,cevap çıkarma,2,,,,,0,
+hata_turu,cevap çıkarma,birlesik,,,,,0,
+hata_turu,altın etiket şüphesi,0,,,,,1,
+hata_turu,altın etiket şüphesi,1,,,,,3,
+hata_turu,altın etiket şüphesi,2,,,,,2,
+hata_turu,altın etiket şüphesi,birlesik,,,,,6,
+vaka,train-2651,0,,,,,okuma,gold=91 pred=90.0 altin_suphe=- kirp=0 kural=boxed tok=684 n_steps=2 kelime=46
+vaka,train-3515,0,,,,,kirpilma,gold=7200 pred=0.8333333333333334 altin_suphe=- kirp=1 kural=son_sayi tok=4096 n_steps=7 kelime=57
+vaka,train-5515,0,,,,,altin,gold=270 pred=105.0 altin_suphe=guclu kirp=0 kural=boxed tok=218 n_steps=5 kelime=40
+vaka,train-4834,0,,,,,okuma,gold=150 pred=151.5 altin_suphe=zayif kirp=0 kural=boxed tok=422 n_steps=4 kelime=45
+vaka,train-6058,0,,,,,okuma,gold=6 pred=7.0 altin_suphe=- kirp=0 kural=boxed tok=389 n_steps=6 kelime=62
+vaka,train-6286,0,,,,,okuma,gold=27201 pred=27200.0 altin_suphe=zayif kirp=0 kural=boxed tok=330 n_steps=4 kelime=43
+vaka,train-5458,1,,,,,okuma,gold=172 pred=192.0 altin_suphe=orta kirp=0 kural=boxed tok=198 n_steps=2 kelime=39
+vaka,train-201,1,,,,,okuma,gold=10 pred=11.0 altin_suphe=- kirp=0 kural=boxed tok=415 n_steps=5 kelime=52
+vaka,train-5599,1,,,,,altin,gold=184 pred=264.0 altin_suphe=guclu kirp=1 kural=boxed tok=4096 n_steps=4 kelime=41
+vaka,train-3515,1,,,,,hesap,gold=7200 pred=4320.0 altin_suphe=- kirp=0 kural=boxed tok=4062 n_steps=7 kelime=57
+vaka,train-5502,1,,,,,okuma,gold=240 pred=120.0 altin_suphe=- kirp=0 kural=boxed tok=175 n_steps=2 kelime=34
+vaka,train-1969,1,,,,,okuma,gold=21 pred=29.0 altin_suphe=- kirp=0 kural=boxed tok=189 n_steps=4 kelime=27
+vaka,train-5515,1,,,,,altin,gold=270 pred=105.0 altin_suphe=guclu kirp=0 kural=boxed tok=213 n_steps=5 kelime=40
+vaka,train-6998,1,,,,,okuma,gold=4 pred=7.0 altin_suphe=- kirp=0 kural=boxed tok=2555 n_steps=3 kelime=36
+vaka,train-6286,1,,,,,okuma,gold=27201 pred=27200.0 altin_suphe=zayif kirp=0 kural=boxed tok=305 n_steps=4 kelime=43
+vaka,train-5520,1,,,,,altin,gold=2100 pred=2400.0 altin_suphe=orta kirp=0 kural=boxed tok=225 n_steps=4 kelime=44
+vaka,train-5458,2,,,,,okuma,gold=172 pred=192.0 altin_suphe=orta kirp=0 kural=boxed tok=198 n_steps=2 kelime=39
+vaka,train-201,2,,,,,okuma,gold=10 pred=14.0 altin_suphe=- kirp=0 kural=boxed tok=401 n_steps=5 kelime=52
+vaka,train-5599,2,,,,,altin,gold=184 pred=264.0 altin_suphe=guclu kirp=0 kural=boxed tok=606 n_steps=4 kelime=41
+vaka,train-3515,2,,,,,kirpilma,gold=7200 pred=1800.0 altin_suphe=- kirp=1 kural=son_sayi tok=4096 n_steps=7 kelime=57
+vaka,train-5515,2,,,,,altin,gold=270 pred=105.0 altin_suphe=guclu kirp=0 kural=boxed tok=218 n_steps=5 kelime=40
+vaka,train-4834,2,,,,,okuma,gold=150 pred=151.5 altin_suphe=zayif kirp=0 kural=boxed tok=418 n_steps=4 kelime=45
+vaka,train-6286,2,,,,,okuma,gold=27201 pred=27200.0 altin_suphe=zayif kirp=0 kural=boxed tok=334 n_steps=4 kelime=43
+vaka,train-5776,2,,,,,okuma,gold=7 pred=10.5 altin_suphe=zayif kirp=0 kural=boxed tok=2506 n_steps=4 kelime=58
+n_steps,2,0,78,77,1,0.9872,,
+n_steps,2,1,78,76,2,0.9744,,
+n_steps,2,2,78,77,1,0.9872,,
+n_steps,2,birlesik,234,230,4,0.9829,"(0.9569, 0.9933)",
+n_steps,3,0,95,95,0,1.0,,
+n_steps,3,1,95,94,1,0.9895,,
+n_steps,3,2,95,95,0,1.0,,
+n_steps,3,birlesik,285,284,1,0.9965,"(0.9804, 0.9994)",
+n_steps,4,0,67,65,2,0.9701,,
+n_steps,4,1,67,63,4,0.9403,,
+n_steps,4,2,67,63,4,0.9403,,
+n_steps,4,birlesik,201,191,10,0.9502,"(0.9109, 0.9728)",
+n_steps,5,0,38,37,1,0.9737,,
+n_steps,5,1,38,36,2,0.9474,,
+n_steps,5,2,38,36,2,0.9474,,
+n_steps,5,birlesik,114,109,5,0.9561,"(0.9014, 0.9811)",
+n_steps,6+,0,22,20,2,0.9091,,
+n_steps,6+,1,22,21,1,0.9545,,
+n_steps,6+,2,22,21,1,0.9545,,
+n_steps,6+,birlesik,66,62,4,0.9394,"(0.8543, 0.9762)",
+soru_uzunlugu,Q1 (≤35 kel.),0,88,88,0,1.0,,
+soru_uzunlugu,Q1 (≤35 kel.),1,88,86,2,0.9773,,
+soru_uzunlugu,Q1 (≤35 kel.),2,88,88,0,1.0,,
+soru_uzunlugu,Q1 (≤35 kel.),birlesik,264,262,2,0.9924,"(0.9728, 0.9979)",
+soru_uzunlugu,Q2 (36–45),0,75,72,3,0.96,,
+soru_uzunlugu,Q2 (36–45),1,75,69,6,0.92,,
+soru_uzunlugu,Q2 (36–45),2,75,70,5,0.9333,,
+soru_uzunlugu,Q2 (36–45),birlesik,225,211,14,0.9378,"(0.8983, 0.9626)",
+soru_uzunlugu,Q3 (46–55),0,63,62,1,0.9841,,
+soru_uzunlugu,Q3 (46–55),1,63,62,1,0.9841,,
+soru_uzunlugu,Q3 (46–55),2,63,62,1,0.9841,,
+soru_uzunlugu,Q3 (46–55),birlesik,189,186,3,0.9841,"(0.9544, 0.9946)",
+soru_uzunlugu,Q4 (>55),0,74,72,2,0.973,,
+soru_uzunlugu,Q4 (>55),1,74,73,1,0.9865,,
+soru_uzunlugu,Q4 (>55),2,74,72,2,0.973,,
+soru_uzunlugu,Q4 (>55),birlesik,222,217,5,0.9775,"(0.9484, 0.9903)",
+cikti_uzunlugu,>500 tok,birlesik,26,18,8,0.6923,,
+cikti_uzunlugu,>1000 tok,birlesik,8,2,6,0.25,,
+tutarlilik,0/3 seed doğru,birlesik,,,,,3,
+tutarlilik,1/3 seed doğru,birlesik,,,,,4,
+tutarlilik,2/3 seed doğru,birlesik,,,,,7,
+tutarlilik,3/3 seed doğru,birlesik,,,,,286,
+sc_egrisi,havuz_s9,k=1,,,,,0.9715,"ci95=[0.9538, 0.9866] oracle=0.9717 kayitli=0.9633 token/problem=371.0"
+sc_egrisi,havuz_s9,k=2,,,,,0.9719,"ci95=[0.9548, 0.9858] oracle=0.9807 kayitli=0.9633 token/problem=743.0"
+sc_egrisi,havuz_s9,k=3,,,,,0.9719,"ci95=[0.9534, 0.987] oracle=0.9857 kayitli=0.9667 token/problem=1114.0"
+sc_egrisi,havuz_s9,k=4,,,,,0.9728,"ci95=[0.9555, 0.9883] oracle=0.989 kayitli=0.97 token/problem=1486.0"
+sc_egrisi,havuz_s9,k=5,,,,,0.9721,"ci95=[0.9529, 0.9886] oracle=0.9914 kayitli=0.9667 token/problem=1857.0"
+sc_egrisi,havuz_s9,k=6,,,,,0.9727,"ci95=[0.9537, 0.9887] oracle=0.9931 kayitli=0.97 token/problem=2229.0"
+sc_egrisi,havuz_s9,k=7,,,,,0.9723,"ci95=[0.9537, 0.9895] oracle=0.9943 kayitli=0.97 token/problem=2600.0"
+sc_egrisi,havuz_s9,k=8,,,,,0.9718,"ci95=[0.9518, 0.9884] oracle=0.9953 kayitli=0.97 token/problem=2972.0"
+sc_egrisi,havuz_s9,k=9,,,,,0.9717,"ci95=[0.9533, 0.9884] oracle=0.996 kayitli=0.97 token/problem=3343.0"
+sc_egrisi,havuz_s9,k=10,,,,,0.9717,"ci95=[0.9517, 0.9883] oracle=0.9967 kayitli=0.97 token/problem=3715.0"
+sc_egrisi,havuz_s10,k=1,,,,,0.9725,"ci95=[0.9556, 0.9871] oracle=0.9723 kayitli=0.9767 token/problem=371.0"
+sc_egrisi,havuz_s10,k=2,,,,,0.9727,"ci95=[0.9564, 0.9869] oracle=0.981 kayitli=0.9767 token/problem=743.0"
+sc_egrisi,havuz_s10,k=3,,,,,0.9747,"ci95=[0.9585, 0.9894] oracle=0.9847 kayitli=0.9733 token/problem=1114.0"
+sc_egrisi,havuz_s10,k=4,,,,,0.9757,"ci95=[0.9573, 0.9893] oracle=0.9868 kayitli=0.98 token/problem=1486.0"
+sc_egrisi,havuz_s10,k=5,,,,,0.976,"ci95=[0.9583, 0.9906] oracle=0.9881 kayitli=0.9733 token/problem=1857.0"
+sc_egrisi,havuz_s10,k=6,,,,,0.9763,"ci95=[0.9588, 0.9908] oracle=0.989 kayitli=0.9767 token/problem=2229.0"
+sc_egrisi,havuz_s10,k=7,,,,,0.9765,"ci95=[0.9601, 0.9915] oracle=0.9895 kayitli=0.9733 token/problem=2600.0"
+sc_egrisi,havuz_s10,k=8,,,,,0.9766,"ci95=[0.9583, 0.9917] oracle=0.9899 kayitli=0.9767 token/problem=2972.0"
+sc_egrisi,havuz_s10,k=9,,,,,0.9767,"ci95=[0.9584, 0.9917] oracle=0.99 kayitli=0.98 token/problem=3343.0"
+sc_egrisi,havuz_s10,k=10,,,,,0.9768,"ci95=[0.9584, 0.9918] oracle=0.99 kayitli=0.9767 token/problem=3715.0"
+sc_egrisi,havuz_s11,k=1,,,,,0.9732,"ci95=[0.957, 0.987] oracle=0.973 kayitli=0.98 token/problem=371.0"
+sc_egrisi,havuz_s11,k=2,,,,,0.9728,"ci95=[0.9558, 0.9869] oracle=0.9813 kayitli=0.98 token/problem=743.0"
+sc_egrisi,havuz_s11,k=3,,,,,0.9756,"ci95=[0.9586, 0.9895] oracle=0.9846 kayitli=0.9733 token/problem=1114.0"
+sc_egrisi,havuz_s11,k=4,,,,,0.9772,"ci95=[0.9607, 0.991] oracle=0.9862 kayitli=0.9767 token/problem=1486.0"
+sc_egrisi,havuz_s11,k=5,,,,,0.9778,"ci95=[0.9595, 0.9926] oracle=0.9873 kayitli=0.98 token/problem=1857.0"
+sc_egrisi,havuz_s11,k=6,,,,,0.978,"ci95=[0.9613, 0.9926] oracle=0.9881 kayitli=0.9833 token/problem=2229.0"
+sc_egrisi,havuz_s11,k=7,,,,,0.9784,"ci95=[0.9616, 0.993] oracle=0.9888 kayitli=0.98 token/problem=2600.0"
+sc_egrisi,havuz_s11,k=8,,,,,0.9783,"ci95=[0.9616, 0.9933] oracle=0.9893 kayitli=0.98 token/problem=2972.0"
+sc_egrisi,havuz_s11,k=9,,,,,0.9782,"ci95=[0.9614, 0.9933] oracle=0.9897 kayitli=0.9767 token/problem=3343.0"
+sc_egrisi,havuz_s11,k=10,,,,,0.9784,"ci95=[0.9604, 0.9933] oracle=0.99 kayitli=0.98 token/problem=3715.0"
+sc_egrisi,birlesik30,k=1,,,,,0.9725,"ci95=[0.9567, 0.986] oracle=0.9723 kayitli=0.9633 token/problem=371.0"
+sc_egrisi,birlesik30,k=2,,,,,0.9724,"ci95=[0.9565, 0.9871] oracle=0.9809 kayitli=0.9633 token/problem=743.0"
+sc_egrisi,birlesik30,k=3,,,,,0.974,"ci95=[0.9575, 0.9885] oracle=0.9848 kayitli=0.9667 token/problem=1114.0"
+sc_egrisi,birlesik30,k=4,,,,,0.9748,"ci95=[0.9572, 0.989] oracle=0.9873 kayitli=0.97 token/problem=1486.0"
+sc_egrisi,birlesik30,k=5,,,,,0.975,"ci95=[0.9565, 0.9894] oracle=0.9889 kayitli=0.9667 token/problem=1857.0"
+sc_egrisi,birlesik30,k=6,,,,,0.9755,"ci95=[0.9578, 0.99] oracle=0.9902 kayitli=0.97 token/problem=2229.0"
+sc_egrisi,birlesik30,k=7,,,,,0.9755,"ci95=[0.9576, 0.9904] oracle=0.9911 kayitli=0.97 token/problem=2600.0"
+sc_egrisi,birlesik30,k=8,,,,,0.976,"ci95=[0.9586, 0.9903] oracle=0.9919 kayitli=0.97 token/problem=2972.0"
+sc_egrisi,birlesik30,k=9,,,,,0.9756,"ci95=[0.9588, 0.9903] oracle=0.9925 kayitli=0.97 token/problem=3343.0"
+sc_egrisi,birlesik30,k=10,,,,,0.9759,"ci95=[0.9576, 0.9903] oracle=0.993 kayitli=0.97 token/problem=3715.0"
+sc_egrisi,birlesik30,k=15,,,,,0.9759,"ci95=[0.9575, 0.9909] oracle=0.9946 kayitli=0.9733 token/problem=5572.0"
+sc_egrisi,birlesik30,k=20,,,,,0.9758,"ci95=[0.9576, 0.9909] oracle=0.9955 kayitli=0.97 token/problem=7429.0"
+sc_egrisi,birlesik30,k=25,,,,,0.9763,"ci95=[0.9572, 0.9913] oracle=0.9961 kayitli=0.9733 token/problem=9286.0"
+sc_egrisi,birlesik30,k=30,,,,,0.9766,"ci95=[0.9583, 0.9916] oracle=0.9967 kayitli=0.9733 token/problem=11144.0"
+problem_zorluk,train-5458,birlesik,30,7,23,0.2333,cot 1/3,sc30_cogunluk=Y tur=okuma altin_suphe=orta n_steps=2
+problem_zorluk,train-201,birlesik,30,15,15,0.5,cot 1/3,sc30_cogunluk=D tur=okuma altin_suphe=- n_steps=5
+problem_zorluk,train-2011,birlesik,30,29,1,0.9667,cot 3/3,sc30_cogunluk=D tur=- altin_suphe=- n_steps=3
+problem_zorluk,train-2651,birlesik,30,29,1,0.9667,cot 2/3,sc30_cogunluk=D tur=okuma altin_suphe=- n_steps=2
+problem_zorluk,train-5599,birlesik,30,4,26,0.1333,cot 1/3,sc30_cogunluk=Y tur=altin altin_suphe=guclu n_steps=4
+problem_zorluk,train-487,birlesik,30,27,3,0.9,cot 3/3,sc30_cogunluk=D tur=- altin_suphe=- n_steps=5
+problem_zorluk,train-3515,birlesik,30,14,16,0.4667,cot 0/3,sc30_cogunluk=D tur=kirpilma altin_suphe=- n_steps=7
+problem_zorluk,train-6314,birlesik,30,26,4,0.8667,cot 3/3,sc30_cogunluk=D tur=- altin_suphe=- n_steps=5
+problem_zorluk,train-7120,birlesik,30,29,1,0.9667,cot 3/3,sc30_cogunluk=D tur=- altin_suphe=- n_steps=3
+problem_zorluk,train-5502,birlesik,30,15,15,0.5,cot 2/3,sc30_cogunluk=Y tur=okuma altin_suphe=- n_steps=2
+problem_zorluk,train-1546,birlesik,30,23,7,0.7667,cot 3/3,sc30_cogunluk=D tur=- altin_suphe=- n_steps=4
+problem_zorluk,train-1969,birlesik,30,30,0,1.0,cot 2/3,sc30_cogunluk=D tur=okuma altin_suphe=- n_steps=4
+problem_zorluk,train-5515,birlesik,30,0,30,0.0,cot 0/3,sc30_cogunluk=Y tur=altin altin_suphe=guclu n_steps=5
+problem_zorluk,train-1202,birlesik,30,22,8,0.7333,cot 3/3,sc30_cogunluk=D tur=- altin_suphe=- n_steps=5
+problem_zorluk,train-4834,birlesik,30,7,23,0.2333,cot 1/3,sc30_cogunluk=Y tur=okuma altin_suphe=zayif n_steps=4
+problem_zorluk,train-6998,birlesik,30,30,0,1.0,cot 2/3,sc30_cogunluk=D tur=okuma altin_suphe=- n_steps=3
+problem_zorluk,train-6058,birlesik,30,29,1,0.9667,cot 2/3,sc30_cogunluk=D tur=okuma altin_suphe=- n_steps=6
+problem_zorluk,train-3144,birlesik,30,27,3,0.9,cot 3/3,sc30_cogunluk=D tur=- altin_suphe=- n_steps=7
+problem_zorluk,train-118,birlesik,30,28,2,0.9333,cot 3/3,sc30_cogunluk=D tur=- altin_suphe=- n_steps=2
+problem_zorluk,train-6286,birlesik,30,1,29,0.0333,cot 0/3,sc30_cogunluk=Y tur=okuma altin_suphe=zayif n_steps=4
+problem_zorluk,train-5520,birlesik,30,4,26,0.1333,cot 2/3,sc30_cogunluk=Y tur=altin altin_suphe=orta n_steps=4
+problem_zorluk,train-5776,birlesik,30,15,15,0.5,cot 2/3,sc30_cogunluk=Y tur=okuma altin_suphe=zayif n_steps=4
+secici_kapi,k=2 uyuşmazlık,birlesik,,,,,0.0181,SC-2 hatalarının bayraklı payı=0.3831
+secici_kapi,k=3 uyuşmazlık,birlesik,,,,,0.0271,SC-3 hatalarının bayraklı payı=0.4974
+secici_kapi,k=5 uyuşmazlık,birlesik,,,,,0.0369,SC-5 hatalarının bayraklı payı=0.6011
+guc,iyimser f=0.0,birlesik,,,,,0.0,durma_kurali_P=1.0 beklenen_acc=0.9938
+guc,iyimser f=0.005,birlesik,,,,,0.0,durma_kurali_P=0.1825 beklenen_acc=0.9888
+guc,iyimser f=0.01,birlesik,,,,,0.0,durma_kurali_P=0.013 beklenen_acc=0.9838
+guc,iyimser f=0.02,birlesik,,,,,0.0,durma_kurali_P=0.0 beklenen_acc=0.9739
+guc,cogunluk+ f=0.0,birlesik,,,,,0.0,durma_kurali_P=0.0 beklenen_acc=0.9792
+guc,cogunluk+ f=0.005,birlesik,,,,,0.0,durma_kurali_P=0.0 beklenen_acc=0.9743
+guc,cogunluk+ f=0.01,birlesik,,,,,0.0,durma_kurali_P=0.0 beklenen_acc=0.9694
+guc,cogunluk+ f=0.02,birlesik,,,,,0.0,durma_kurali_P=0.0 beklenen_acc=0.9596
+kirlilik,val300,T=0,300,,,,0.3594,"ci95=[0.342, 0.3773] null=0.1087 tam=0 ilk8=2 rougeL>=0.75:4 yeni_sayi=0.1211"
+kirlilik,train_rest300,T=0,300,,,,0.3528,"ci95=[0.3346, 0.3717] null=0.107 tam=0 ilk8=2 rougeL>=0.75:7 yeni_sayi=0.1196"
+teshis_farki,val300 − train_rest200 (T=0.7),birlesik,,,,,3.08,"ci95_problem=[-0.2, 6.31] reweighted_val=0.9717"

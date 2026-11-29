@@ -1,0 +1,77 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{tikz}
+\begin{document}
+\begin{tikzpicture}[x=2.6cm,y=1.1cm,font=\scriptsize]
+\node[anchor=west] at (0.0,0.8) {\textbf{Panel A: acc − CoT (0.9733), puan}};
+\node[anchor=east] at (-0.05,-0.5) {H01};
+\filldraw[fill=blue!11!white,draw=white] (0.0,0) rectangle (1.0,-1);
+\node[align=center] at (0.5,-0.5) {-0.11\\0.9722 ± 0.0019\\$\Delta_{R1}$ R=1};
+\filldraw[fill=red!0!white,draw=white] (1.0,0) rectangle (2.0,-1);
+\node[align=center] at (1.5,-0.5) {+0.00\\0.9733 ± 0.0033\\$\Delta_{R1}$ +0.11 [-0.22, +0.44]};
+\filldraw[fill=blue!11!white,draw=white] (2.0,0) rectangle (3.0,-1);
+\node[align=center] at (2.5,-0.5) {-0.11\\0.9722 ± 0.0019\\$\Delta_{R1}$ +0.00 [-0.33, +0.33]};
+\node[anchor=east] at (-0.05,-1.5) {H04};
+\filldraw[fill=red!11!white,draw=white] (0.0,-1) rectangle (1.0,-2);
+\node[align=center] at (0.5,-1.5) {+0.11\\0.9744 ± 0.0019\\$\Delta_{R1}$ R=1};
+\filldraw[fill=red!0!white,draw=white] (1.0,-1) rectangle (2.0,-2);
+\node[align=center] at (1.5,-1.5) {+0.00\\0.9733 ± 0.0000\\$\Delta_{R1}$ -0.11 [-0.33, +0.00]};
+\filldraw[fill=blue!11!white,draw=white] (2.0,-1) rectangle (3.0,-2);
+\node[align=center] at (2.5,-1.5) {-0.11\\0.9722 ± 0.0019\\$\Delta_{R1}$ -0.22 [-0.56, +0.00]};
+\node[anchor=east] at (-0.05,-2.5) {H06};
+\filldraw[fill=blue!11!white,draw=white] (0.0,-2) rectangle (1.0,-3);
+\node[align=center] at (0.5,-2.5) {-0.11\\0.9722 ± 0.0019\\$\Delta_{R1}$ R=1};
+\filldraw[fill=blue!11!white,draw=white] (1.0,-2) rectangle (2.0,-3);
+\node[align=center] at (1.5,-2.5) {-0.11\\0.9722 ± 0.0019\\$\Delta_{R1}$ +0.00 [-0.44, +0.44]};
+\filldraw[fill=blue!11!white,draw=white] (2.0,-2) rectangle (3.0,-3);
+\node[align=center] at (2.5,-2.5) {-0.11\\0.9722 ± 0.0019\\$\Delta_{R1}$ +0.00 [-0.44, +0.44]};
+\node at (0.5,0.25) {R = 1};
+\node at (1.5,0.25) {R = 2};
+\node at (2.5,0.25) {R = 3};
+\node[anchor=west] at (3.6,0.8) {\textbf{Panel B: acc − SC-$k_t$ kanonik, puan}};
+\node[anchor=east] at (3.5500000000000003,-0.5) {H01};
+\filldraw[fill=blue!22!white,draw=white] (3.6,0) rectangle (4.6,-1);
+\node[align=center] at (4.1,-0.5) {-0.22\\0.9722 ± 0.0019\\$\Delta_{R1}$ R=1};
+\filldraw[fill=blue!33!white,draw=white] (4.6,0) rectangle (5.6,-1);
+\node[align=center] at (5.1,-0.5) {-0.33\\0.9733 ± 0.0033\\$\Delta_{R1}$ +0.11 [-0.22, +0.44]};
+\filldraw[fill=blue!33!white,draw=white] (5.6,0) rectangle (6.6,-1);
+\node[align=center] at (6.1,-0.5) {$\geq$ -0.33\\0.9722 ± 0.0019\\$\Delta_{R1}$ +0.00 [-0.33, +0.33]};
+\node[anchor=east] at (3.5500000000000003,-1.5) {H04};
+\filldraw[fill=blue!11!white,draw=white] (3.6,-1) rectangle (4.6,-2);
+\node[align=center] at (4.1,-1.5) {-0.11\\0.9744 ± 0.0019\\$\Delta_{R1}$ R=1};
+\filldraw[fill=blue!22!white,draw=white] (4.6,-1) rectangle (5.6,-2);
+\node[align=center] at (5.1,-1.5) {$\geq$ -0.22\\0.9733 ± 0.0000\\$\Delta_{R1}$ -0.11 [-0.33, +0.00]};
+\filldraw[fill=blue!33!white,draw=white] (5.6,-1) rectangle (6.6,-2);
+\node[align=center] at (6.1,-1.5) {$\geq$ -0.33\\0.9722 ± 0.0019\\$\Delta_{R1}$ -0.22 [-0.56, +0.00]};
+\node[anchor=east] at (3.5500000000000003,-2.5) {H06};
+\filldraw[fill=blue!22!white,draw=white] (3.6,-2) rectangle (4.6,-3);
+\node[align=center] at (4.1,-2.5) {-0.22\\0.9722 ± 0.0019\\$\Delta_{R1}$ R=1};
+\filldraw[fill=blue!33!white,draw=white] (4.6,-2) rectangle (5.6,-3);
+\node[align=center] at (5.1,-2.5) {$\geq$ -0.33\\0.9722 ± 0.0019\\$\Delta_{R1}$ +0.00 [-0.44, +0.44]};
+\filldraw[fill=blue!33!white,draw=white] (5.6,-2) rectangle (6.6,-3);
+\node[align=center] at (6.1,-2.5) {$\geq$ -0.33\\0.9722 ± 0.0019\\$\Delta_{R1}$ +0.00 [-0.44, +0.44]};
+\node at (4.1,0.25) {R = 1};
+\node at (5.1,0.25) {R = 2};
+\node at (6.1,0.25) {R = 3};
+\node[anchor=west] at (0,-3.4) {Ölçek sabit [$-1$, $+1$] puan (sıfır merkezli; dışı kırpılır, *). En iyi hücre vurgulanmaz (kart §4).};
+\node[anchor=west] at (0,-4.2) {\textbf{Panel C: doğruluk, R = 0 (SC-3) … 3}};
+\draw[->] (0,-7.2) -- (5.1000000000000005,-7.2);
+\node[below] at (0.0,-7.2) {0};
+\node[below] at (1.6,-7.2) {1};
+\node[below] at (3.2,-7.2) {2};
+\node[below] at (4.800000000000001,-7.2) {3};
+\draw[black,opacity=0.35] (0.0,-6.532499999999999) -- (1.6,-6.617499999999998) -- (3.2,-6.617499999999998) -- (4.800000000000001,-6.617499999999998);
+\draw[black,opacity=0.35] (0.0,-6.617499999999998) -- (1.6,-6.617499999999998) -- (3.2,-6.532499999999999) -- (4.800000000000001,-6.617499999999998);
+\draw[black,opacity=0.35] (0.0,-6.617499999999998) -- (1.6,-6.699999999999999) -- (3.2,-6.699999999999999) -- (4.800000000000001,-6.699999999999999);
+\draw[black,thick] (0.0,-6.589166666666665) -- (1.6,-6.644999999999998) -- (3.2,-6.6166666666666645) -- (4.800000000000001,-6.644999999999998) node[right] {H01};
+\draw[red!70!black,opacity=0.35] (0.0,-6.532499999999999) -- (1.6,-6.532499999999999) -- (3.2,-6.617499999999998) -- (4.800000000000001,-6.617499999999998);
+\draw[red!70!black,opacity=0.35] (0.0,-6.617499999999998) -- (1.6,-6.617499999999998) -- (3.2,-6.617499999999998) -- (4.800000000000001,-6.699999999999999);
+\draw[red!70!black,opacity=0.35] (0.0,-6.617499999999998) -- (1.6,-6.617499999999998) -- (3.2,-6.617499999999998) -- (4.800000000000001,-6.617499999999998);
+\draw[red!70!black,thick] (0.0,-6.589166666666665) -- (1.6,-6.589166666666665) -- (3.2,-6.617499999999998) -- (4.800000000000001,-6.644999999999998) node[right] {H04};
+\draw[blue!70!black,opacity=0.35] (0.0,-6.532499999999999) -- (1.6,-6.617499999999998) -- (3.2,-6.617499999999998) -- (4.800000000000001,-6.617499999999998);
+\draw[blue!70!black,opacity=0.35] (0.0,-6.617499999999998) -- (1.6,-6.617499999999998) -- (3.2,-6.617499999999998) -- (4.800000000000001,-6.617499999999998);
+\draw[blue!70!black,opacity=0.35] (0.0,-6.617499999999998) -- (1.6,-6.699999999999999) -- (3.2,-6.699999999999999) -- (4.800000000000001,-6.699999999999999);
+\draw[blue!70!black,thick] (0.0,-6.589166666666665) -- (1.6,-6.644999999999998) -- (3.2,-6.644999999999998) -- (4.800000000000001,-6.644999999999998) node[right] {H06};
+\draw[dashed,gray] (0,-6.617499999999998) -- (4.800000000000001,-6.617499999999998) node[right] {CoT 0.9733};
+\draw[dashed,gray] (0,-6.589999999999998) -- (4.800000000000001,-6.589999999999998) node[right] {SC-3 0.9744};
+\end{tikzpicture}
+\end{document}

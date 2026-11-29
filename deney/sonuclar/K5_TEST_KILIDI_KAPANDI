@@ -1,0 +1,40 @@
+{
+ "acilis": "2026-10-20T20:54:47",
+ "acan": "şef (otonomi yetkisi; durma kuralı K4→K5)",
+ "acilis_sayisi": 1,
+ "T4_T5": "T4 açılmaz (İLERLEME yok), T5 yok (DESTEK/ONARIM yok) — on-kayit-K5 §9 ek satır (tahlil-tur2)",
+ "birincil_debate_kolu": "H01 (R=1, ana karar t=1); H02 H01 test kaydından",
+ "k_c_k_t": {
+  "H01": [
+   6,
+   13
+  ],
+  "H02": [
+   3,
+   4
+  ]
+ },
+ "sha256": {
+  "notlar/on-kayit-K5.md": "ba238b428bb3bb9b31fa7d29b86a141967b7a6566f47e422b67c3e145d1fae9c",
+  "notlar/on-kayit-metrikler.md": "2220dddbadbecf6c237f8bf7a34a8d18cb78016017ee044cdf802ee602e1b3ba",
+  "scripts/llm_istemci.py": "a11c033d8da0b9ae75fc9893457ce09d0cef42ed98b3a107c78ce7c16adbb068",
+  "scripts/promptlar.py": "9c10e3e1b9e61a722c5143204cbb1170b31a0b78028b5ebb7edeb3b6ae9f76a4",
+  "scripts/degerlendir.py": "e2d97708bc724ea20c39da8ab295dd458fa976eb757bfab79dbf0a7bb4abe158",
+  "scripts/rakip_kos.py": "9b9595d9926b0862ab5b4e5b829a472787b0f31815a32001cc56dc9b5e81ddbc",
+  "scripts/k5_birlestir.py": "a25719931a716bb0ba134b3b30741538515256eb4feb64cc2c9cf38d13d537fd",
+  "scripts/k5_analiz.py": "719dd4afa74c81c89b0bc04e3ff46f55634df5da5c219bee35918d5da2f84160",
+  "scripts/k5_test_sarmal.py": "c001ae25df5530513fcdf534aae7ac55a7fbdfd5428a7accc9e8cf043bd1c789",
+  "scripts/k5_replikasyon_kapisi.py": "6ee5181cdc0786a750d416f35b73cada546b377dd238bf347023cc234cf00555",
+  "scripts/platinum_eslem.py": "f44707d0d8e55ab3cd38fae28d4e8b7f3f2198dd73597ef3af20e56d3a521aed",
+  "data/splits/test1319.jsonl": "4088c51b6548e604e744c3b7d5e9d360215f382709252822ba846a51ba2c210c",
+  "kuyruk/k5-test.jsonl": "11900f78a6883fb9a39b6130909843badccb45b02bf47020be41e58a452d68b4",
+  "kuyruk/k5-test.beklenti.json": "84d13fdce00da8e2bd755b854c2b58ec28283b6fbf91295646306259479005a8",
+  "varyantlar/h01-du-debate/du_cekirdek.py": "aae1a4cbe3f06908de30b6aeebc5eea00a49a91593db34b82c825e638190767e",
+  "varyantlar/h01-du-debate/test_du.py": "9f17b287564f2d3bbb230a7ed7cd390142f70b329da4a6e65a60c601b17597d9",
+  "varyantlar/h01-du-debate/varyant_kos.py": "3bc43913d0d9538b500912279de8c4e7ddf6af7d02bdf2de64c59407fa23c4fd",
+  "varyantlar/h02-h03-hesap/hesap.py": "2b36c9f12fc4c48159b6f182373f8008bb7681724e1a017b6b86855f03375f27",
+  "varyantlar/h02-h03-hesap/test_hesap.py": "697d525815bc77207513f3f89c689c23e0f6e97b4669e5cb4ad2fc83d67c9083"
+ },
+ "kapanis": "2026-10-21T03:46:04",
+ "analiz": "sonuclar/k5-analiz.md (2026-10-21T03:41:49, bir kez); mekanik karar B"
+}

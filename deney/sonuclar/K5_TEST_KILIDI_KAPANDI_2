@@ -1,0 +1,132 @@
+{
+ "acilis": "2026-10-24T02:48:49",
+ "acilis_sayisi": 2,
+ "acan": "şef (kullanıcı onayı 2026-10-21/24: ek kollar a/b/a2/d)",
+ "kapsam": "EK KOLLAR test kolları: H07 ToT, H04-test (H08 ara ürünü), H08; ardından H09 ReAct (kart koşumdan önce) — kilit H09 testi bitene dek açık; ek_analiz bir kez",
+ "beyan": "İkinci test açılışı; ilk açılış K5 (2026-10-20 20:54:47 → 2026-10-21 03:46:04). K5 kararı (B) değişmez.",
+ "k_t": {
+  "H07": [
+   1,
+   2
+  ],
+  "H08": [
+   8,
+   21
+  ]
+ },
+ "sha256": {
+  "notlar/on-kayit-ek.md": "46535743a51db3e8405cf9de917c484a86a8639b43c05e5bcbd04646c5f2bee7",
+  "notlar/on-kayit-K5.md": "ba238b428bb3bb9b31fa7d29b86a141967b7a6566f47e422b67c3e145d1fae9c",
+  "notlar/on-kayit-metrikler.md": "2220dddbadbecf6c237f8bf7a34a8d18cb78016017ee044cdf802ee602e1b3ba",
+  "hipotezler/H07-tot.md": "ad6298b0d3c85d1c3f7b3d8a5cf918596b766be54514d1971a319ddfea0570de",
+  "hipotezler/H08-tam-mimari.md": "da6eebd3451c898482fa950c1a346937adba5613981ecb98eecc85fa08d6093b",
+  "scripts/llm_istemci.py": "a11c033d8da0b9ae75fc9893457ce09d0cef42ed98b3a107c78ce7c16adbb068",
+  "scripts/promptlar.py": "7ef06783458e3326ea2d2aa149fc2c50b6c91e2934097bcc346eff172dc71230",
+  "scripts/degerlendir.py": "e2d97708bc724ea20c39da8ab295dd458fa976eb757bfab79dbf0a7bb4abe158",
+  "scripts/k5_test_sarmal.py": "c001ae25df5530513fcdf534aae7ac55a7fbdfd5428a7accc9e8cf043bd1c789",
+  "scripts/ek_birlestir.py": "c3a3246f856b1e98eefdcf6d11399e39b58fafd4823096ff9a1831fdd1130d28",
+  "scripts/ek_analiz.py": "c706b40716bf7f23d75a5d3bd957909d9d505cc548cefcd651d35080cb657ebf",
+  "scripts/kurgusal_hata.py": "9492272ca23736f54b38f093f9e027dad7127db4b3f2b5ca388bcc1f7d53f69e",
+  "data/splits/test1319.jsonl": "4088c51b6548e604e744c3b7d5e9d360215f382709252822ba846a51ba2c210c",
+  "kuyruk/ek-test.jsonl": "b0b823f5827778e35af17e5c281cad227c21e3a73d29b7da7371c141926e2744",
+  "kuyruk/ek-test.beklenti.json": "d0f1d6969001ba50bce8c20ab37e65532966258b9c868a0c447e5124841e25a3",
+  "varyantlar/h07-tot/test_tot.py": "b17bca22fd79cdd240174d7e75870fe4b444941b3745ec3d23e74bcb5431d01a",
+  "varyantlar/h07-tot/tot_kos.py": "7d2fff064bbdc4e3a0050998c38c6b50bb5df1b6cbbc8ac802b1244725856bc7",
+  "varyantlar/h08-tam-mimari/h04_test_kos.py": "c27bf04ab5c37e8c1be56c3c4cc545ff2ac4b78691025489070e1f4c140f3457",
+  "varyantlar/h08-tam-mimari/kayit_kaynak.py": "338692ee0c1e23bc3b46492300ab23effe5b73b386d4a492bb85dd92c3aa2cbb",
+  "varyantlar/h08-tam-mimari/test_h08.py": "5739692ca46ed2e6b45e28ef1d44a6b0cd2d1b9854716a708b61ea4f4b1a165b",
+  "varyantlar/h08-tam-mimari/varyant_kos.py": "b906426fb0ea9d378489809b3cfe205016e07c67feba636bd432361abc52473e"
+ },
+ "kapsam_ek_v1_1": [
+  "h09-react-test-duman",
+  "h09-react-test"
+ ],
+ "k_t_ek": {
+  "H09": [
+   3,
+   5
+  ]
+ },
+ "sha256_ek": {
+  "notlar/on-kayit-ek.md": "972a6e0d053f80a02a106d9aa7e8bb61daa9b369cedf99d4cdcb43ebc597f6c5",
+  "hipotezler/H09-react.md": "e6ee24c7d72b14f0c178060d789176a1d09febd3e9623d6ac763df532abb3019",
+  "scripts/ek_analiz_h09.py": "560356ab66ecc2b0cbad9df688cbaecbfd0249de58c99fefec0490fd94c1935e",
+  "scripts/kurgusal_hata_h09.py": "e0a1648539a9b32aeb17231d6b5b35c75018710829e9ff981f6c502f630e3109",
+  "kuyruk/ek-test-react.jsonl": "ff9251ce7c9b2091245185f817aa4acd84a9b10e83a186573c5aeabdac9d2d47",
+  "kuyruk/ek-test-react.beklenti.json": "d3268b6c8cfee3cc7e8db10e3ecb2d503ad88ea9e4f5a6a91e4956e046a79f93",
+  "varyantlar/h09-react/birlestir_h09.py": "58309b3cc9b84151bfb5f5d8dfe6e40ccf3ac2cad3ee75765d57a1859a6eabf5",
+  "varyantlar/h09-react/hesap_makinesi.py": "087dd1c8200a2e1662ac491ca343de48452c6467d406a5db7e7c375e90a7c35f",
+  "varyantlar/h09-react/react_istem.py": "2aa6b1b359611e0b3c6ef9e8bb71e4d72d8be7637563ec9fe90405c2a5768771",
+  "varyantlar/h09-react/react_kos.py": "b42e027de465b6aefe014b11774dde505bd6446ddd176a141a387cf597cdcd98",
+  "varyantlar/h09-react/test_react.py": "6650ab308431f3aec9e5e82e2d64ab2d1af887f37b6d27c733607ff49dc475ef",
+  "varyantlar/h09-react/kaynak/KAYNAK.md": "33c20971c6575cf1d9ff34b841428b9277ed1bc98d8a132ab8e1c022857ffd35",
+  "varyantlar/h09-react/kaynak/SHA1SUMS": "47797afa49b015ffbe99e60c304f1e8cd13026a8fe2796e821bf434cadd9d4b3",
+  "varyantlar/h09-react/kaynak/lc_agent.py": "4d8c7fdfd83e914fd6b8fcbb05ac7c3ceefb3aef43247fb60755624513825697",
+  "varyantlar/h09-react/kaynak/lc_mrkl_base.py": "66cdae22360101b3eea267d24cb88aa7920e55ee8266561f75eda313c4d95ea9",
+  "varyantlar/h09-react/kaynak/lc_mrkl_output_parser.py": "dc678dfa1939b65e1fbd4786cd49cb8a1e08f894b7e92910d3b4cf57791755db",
+  "varyantlar/h09-react/kaynak/lc_mrkl_prompt.py": "176512840a4b87f13b24e5e1bc75c44b860663f4afe1d1b57cd0d86cad1a1e33",
+  "varyantlar/h09-react/kaynak/lc_tools.py": "d6faa44daa624a63e24b33eaeb0dfe8c091ed6852e593ae1c442f0b27e0f713f",
+  "varyantlar/h09-react/kaynak/lcc_load_tools.py": "c75197c9508562b9fd289f83767b102bfa6456f5ef0186e657987555039c585f"
+ },
+ "ek_guncelleme": {
+  "zaman": "2026-10-24T07:23:38",
+  "yazan": "deney-tahlilci",
+  "kaynak": "on-kayit-ek.md v1.1 §11.5 (ek alanlar; mevcut alanlar DEĞİŞMEDİ) + §10 '(H09 ek satırı)'",
+  "k_t_ek_bicim": "[k_c, k_t] (mevcut 'k_t' alanıyla aynı biçim)",
+  "on_kayit_ek_v1_0_onek_dogrulama": "| v1.1 | satırından önceki bayt öneki sha256 = 46535743…f2bee7 (mevcut 'sha256' alanıyla EŞİT)",
+  "val_json": "sonuclar/ek-analiz-h09-val.json",
+  "test_komutu_ek": "--kc 3 --kt 5 --val-tok 1780.1 --val-json sonuclar/ek-analiz-h09-val.json"
+ },
+ "kapanis": {
+  "zaman": "2026-10-24T08:20:31",
+  "kapatan": "deney-tahlilci",
+  "analiz_zamanlari": {
+   "ek_analiz.py": "2026-10-24T08:07:13",
+   "ek_analiz_h09.py": "2026-10-24T08:12:32"
+  },
+  "analiz_kosum_sayisi": {
+   "ek_analiz.py": 1,
+   "ek_analiz_h09.py": 1
+  },
+  "regresyon": "338/338 (ek_analiz) · 338/338 (ek_analiz_h09)",
+  "kilit_sha_dogrulama_acilistan_once": "sha256 (21/21; on-kayit-ek.md v1.0 öneki 46535743…f2bee7 = kilit) · sha256_ek 19/19 EŞİT",
+  "birlesik_kayitlar": {
+   "runs/20261024-080655_h04-test_s0_birlesik": "6e4d73c2b178aedb567d5abce3c1a310bee588a03247f44d7be66cd96f2bfcee",
+   "runs/20261024-080655_h07-tot-test_s0_birlesik": "fe3f85339b52fb1dfb3355061474fa89bfea70c46f2ba84bc2fa4975c3cadbd9",
+   "runs/20261024-080656_h08-test_s0_birlesik": "a29721332d33bce24bea429e9220185459aff8c80faf0e69ba583a485d4040c4",
+   "runs/20261024-080656_h09-react-test_s0_birlesik": "8b2dfdbe37e2c68854f6754a5c1d9242ffd886138621c8792dbd73e7fddb2e95",
+   "runs/20261024-080657_h04-test_s1_birlesik": "a987e176785496cc39fe0669bc1e7ce24a6c54aca78399d7069bd588256cdf75",
+   "runs/20261024-080657_h07-tot-test_s1_birlesik": "f97e6945888ea19664ba327f0234e642619ffd87f54e504f078c778859c7f0ae",
+   "runs/20261024-080658_h08-test_s1_birlesik": "9d10a1b9048d8488cfae58f23f1d67fb234e6ac66b397bc969f9bac809a9febd",
+   "runs/20261024-080658_h09-react-test_s1_birlesik": "fe719b6e112b581f32132e0cb9e1d2f4072cf2f90ca38da7a950cb16cafad6f6",
+   "runs/20261024-080659_h04-test_s2_birlesik": "af8449604c6bd96691809d26eacfb3b74736b3e23eacdcb70ea54798deefad12",
+   "runs/20261024-080659_h07-tot-test_s2_birlesik": "21fc9eb88fa33e2a3946deb17d0021f3cb10e8a774816932ca6edff937368f18",
+   "runs/20261024-080700_h08-test_s2_birlesik": "fd6331a949e88e3306aa93f8118e5943807156762f9267779459de39ee3eb55f",
+   "runs/20261024-080700_h09-react-test_s2_birlesik": "336d3ec7e288d262d6ef747ec6a032f228dc968013d0c6274c0fb48c1b44da18"
+  },
+  "analiz_dosyalari_sha256": {
+   "sonuclar/ek-analiz.json": "ba91256552504ef22f6d4056fc1ab228d482fc78430b62bd3a9901186828dfa1",
+   "sonuclar/ek-analiz.md": "62ab837458c392060b8e5cadda06d1d522fbe835f623944a362e6d0470fe5f4c",
+   "sonuclar/ek-analiz-test.json": "ba91256552504ef22f6d4056fc1ab228d482fc78430b62bd3a9901186828dfa1",
+   "sonuclar/ek-analiz-test.md": "62ab837458c392060b8e5cadda06d1d522fbe835f623944a362e6d0470fe5f4c",
+   "sonuclar/ek-analiz-h09.json": "a24175fa3e02b077b332c36e771a1476b8caf0a2684195719b511fdd9c8472c9",
+   "sonuclar/ek-analiz-h09.md": "cbd67016ae38d779145e2e06426f9ee05853a810b2e400b53bf3c70ee91a41f7",
+   "sonuclar/ek-analiz-h09-test.json": "a24175fa3e02b077b332c36e771a1476b8caf0a2684195719b511fdd9c8472c9",
+   "sonuclar/ek-analiz-h09-test.md": "cbd67016ae38d779145e2e06426f9ee05853a810b2e400b53bf3c70ee91a41f7",
+   "sonuclar/ek-test-leaderboard.md": "a2337d11ce0ded5a7070e331c7115b015fd237fa7388f33abee206553e353ef6",
+   "sonuclar/ek-test-leaderboard.csv": "ca4557872d184e63bf0e76cec75d1c6d42343750cf3fa541fe9ee2e33a5312e7",
+   "sonuclar/kurgusal-hata-tablosu.md": "47fd773b045a97f1088f22f1f70c45adb03948bb1bb39c58e938fed910099e26",
+   "sonuclar/kurgusal-hata.csv": "092ed4c3595af9f3d045489e6cee874b8cb21acb18b0da00ccc6cd8164ab3cca",
+   "sonuclar/kurgusal-hata.json": "17e9828a6f0124b16e5fc480370a77f14071e7b45bd1d6ac6ca19723df57f1f6",
+   "sonuclar/kurgusal-hata.md": "aa30d8808c953e6a088ec53d418646ec2a513e67864917cab77ae795d37f595c",
+   "sonuclar/kol-ek-test.json": "5ab2d71eca338671c436e21f888fbe3b698d507de1e6aa15d3469edad6518b58",
+   "scripts/kurgusal_hata_ek_test.py": "9c0b2e6863b5c66d700aafc034ff86edf6be26573eefadca556a6624c36ff7d1",
+   "scripts/kurgusal_hata_h09.py": "e0a1648539a9b32aeb17231d6b5b35c75018710829e9ff981f6c502f630e3109",
+   "scripts/ek_analiz.py": "c706b40716bf7f23d75a5d3bd957909d9d505cc548cefcd651d35080cb657ebf",
+   "scripts/ek_analiz_h09.py": "560356ab66ecc2b0cbad9df688cbaecbfd0249de58c99fefec0490fd94c1935e",
+   "scripts/kurgusal_hata.py": "9492272ca23736f54b38f093f9e027dad7127db4b3f2b5ca388bcc1f7d53f69e"
+  },
+  "ad_notu": "on-kayit-ek §3 kapanış adı 'sonuclar/EK_TEST_KILIDI_KAPANDI' der; şef talimatıyla 'K5_TEST_KILIDI_KAPANDI_2' kullanıldı (içerik aynı; ilk kapanış dosyası K5_TEST_KILIDI_KAPANDI'ye dokunulmadı).",
+  "beyan": "İkinci açılış kapandı. K5 kararı (B) değişmez. Üçüncü açılış yok. Analizden sonra test'e dayalı istem/eşik/kart/kol değişikliği yasak (§8)."
+ }
+}

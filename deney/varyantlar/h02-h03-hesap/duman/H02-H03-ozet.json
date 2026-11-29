@@ -1,0 +1,327 @@
+{
+ "surum": "h02-h03-hesap-v1",
+ "kaynak": {
+  "h01": [
+   {
+    "run": "20261020-172944_h01-duman_s0",
+    "S": 0,
+    "n": 20,
+    "split": "smoke20"
+   }
+  ],
+  "cot": {
+   "0": "runs/20261020-155536_baseline_s0",
+   "1": "runs/20261020-155711_baseline_s1",
+   "2": "runs/20261020-155855_baseline_s2"
+  },
+  "sc_havuz": {
+   "9": "runs/20261020-160044_sc-havuz_s9",
+   "10": "runs/20261020-161833_sc-havuz_s10",
+   "11": "runs/20261020-163633_sc-havuz_s11"
+  },
+  "n_kararli_dogru": 286
+ },
+ "H02": {
+  "s0": {
+   "n": 20,
+   "seed_S": 0,
+   "acc_H01": 1.0,
+   "acc_H02": 1.0,
+   "n_tetik": 0,
+   "tetik_orani": 0.0,
+   "tetik_orani_wilson95": [
+    0.0,
+    0.1611
+   ],
+   "token_H01_ana_per_problem": 4261.05,
+   "token_H02_per_problem": 1003.45,
+   "token_azalma": 0.7645,
+   "cagri_H02_per_problem": 3.0,
+   "delta_H02_H01": 0.0,
+   "mcnemar_vs_H01": {
+    "n": 20,
+    "b_wc": 0,
+    "c_cw": 0,
+    "p_cc": 1.0,
+    "lehte": false,
+    "w_c_ids": [],
+    "c_w_ids": []
+   },
+   "dilimler": {
+    "3/3": {
+     "n": 20,
+     "acc_H01": 1.0,
+     "acc_H02": 1.0
+    },
+    "2/1": {
+     "n": 0,
+     "acc_H01": null,
+     "acc_H02": null
+    },
+    "1/1/1": {
+     "n": 0,
+     "acc_H01": null,
+     "acc_H02": null
+    },
+    "None'lu": {
+     "n": 0,
+     "acc_H01": null,
+     "acc_H02": null
+    }
+   },
+   "oybirligi_dilimi": {
+    "n": 20,
+    "H01_cw_ids": [],
+    "H01_wc_ids": [],
+    "oybirligi_yanlis_ids": [],
+    "oybirligi_yanlis_altin_supheli_ortusme": []
+   },
+   "kararli_dogru": {
+    "n": 20,
+    "bozulma_H01": [],
+    "bozulma_H02": []
+   },
+   "temiz_val_delta_H02_H01": {
+    "tum": {
+     "n": 20,
+     "delta": 0.0
+    },
+    "altin7_haric": {
+     "n": 20,
+     "delta": 0.0
+    },
+    "guclu2_haric": {
+     "n": 20,
+     "delta": 0.0
+    }
+   },
+   "sc_cagri_eslesik": {
+    "k": 3,
+    "n": 20,
+    "acc_H02": 1.0,
+    "acc_sc_kanonik": 1.0,
+    "acc_sc_beklenen": 1.0,
+    "delta_vs_kanonik": 0.0,
+    "delta_vs_beklenen": 0.0,
+    "mcnemar_vs_kanonik": {
+     "n": 20,
+     "b_wc": 0,
+     "c_cw": 0,
+     "p_cc": 1.0,
+     "lehte": false
+    }
+   },
+   "sc_token_eslesik": {
+    "k": 3,
+    "n": 20,
+    "acc_H02": 1.0,
+    "acc_sc_kanonik": 1.0,
+    "acc_sc_beklenen": 1.0,
+    "delta_vs_kanonik": 0.0,
+    "delta_vs_beklenen": 0.0,
+    "mcnemar_vs_kanonik": {
+     "n": 20,
+     "b_wc": 0,
+     "c_cw": 0,
+     "p_cc": 1.0,
+     "lehte": false
+    }
+   },
+   "vs_cot": {
+    "acc_cot": 1.0,
+    "delta_H02_cot": 0.0,
+    "mcnemar": {
+     "n": 20,
+     "b_wc": 0,
+     "c_cw": 0,
+     "p_cc": 1.0,
+     "lehte": false,
+     "w_c_ids": [],
+     "c_w_ids": []
+    },
+    "temiz_val": {
+     "tum": {
+      "n": 20,
+      "delta": 0.0
+     },
+     "altin7_haric": {
+      "n": 20,
+      "delta": 0.0
+     },
+     "guclu2_haric": {
+      "n": 20,
+      "delta": 0.0
+     }
+    }
+   },
+   "duyarlilik_2orn": {
+    "acc": 1.0,
+    "tetik_orani": 0.0,
+    "token_per_problem": 665.8,
+    "cagri_per_problem": 2.0
+   }
+  },
+  "toplam": {
+   "n_seed": 1,
+   "delta_H02_H01_ort": 0.0,
+   "delta_H02_H01_min": 0.0,
+   "token_azalma_ort": 0.7645,
+   "tetik_orani_ort": 0.0,
+   "jaccard_tetik": {},
+   "kart_kosullari (mekanik bayrak; karar tahlilcinin; 3 seed şartı)": {
+    "OLDUR_a: ort Δ ≤ −0.0067": false,
+    "OLDUR_b: token azalması < %50": false,
+    "PARETO: |ort Δ| ≤ 0.0033 ∧ azalma ≥ %50 ∧ min seed Δ > −0.01": true,
+    "KORUMA: +0.0033 < ort Δ ≤ +0.01": false,
+    "INCELE: ort Δ > +0.01": false,
+    "INCELE: token azalması > %90": false,
+    "INCELE: H02 − CoT > +0.0234": false,
+    "n_seed_yeterli (=3)": false
+   }
+  }
+ },
+ "H03": {
+  "s0": {
+   "n": 20,
+   "seed_S": 0,
+   "n_tetik": 0,
+   "tetik_orani": 0.0,
+   "tetik_orani_wilson95": [
+    0.0,
+    0.1611
+   ],
+   "tetik_nedenleri": {},
+   "tetiklenen_S00_hata_orani": null,
+   "tetiklenen_S00_hata_wilson95": null,
+   "acc_S00": 1.0,
+   "acc_H03": 1.0,
+   "acc_H03sc": 1.0,
+   "acc_H01": 1.0,
+   "wc_vs_S00": 0,
+   "cw_vs_S00": 0,
+   "net_kurtarma_vs_S00": 0,
+   "mcnemar_vs_S00": {
+    "n": 20,
+    "b_wc": 0,
+    "c_cw": 0,
+    "p_cc": 1.0,
+    "lehte": false,
+    "w_c_ids": [],
+    "c_w_ids": []
+   },
+   "token_H03_per_problem": 326.2,
+   "token_cot_per_problem": 336.05,
+   "token_orani_H03_cot": 0.9707,
+   "cagri_H03_per_problem": 1.0,
+   "token_H03sc_per_problem": 326.2,
+   "auroc_uzunluk_hata_S00": null,
+   "auroc_uzunluk_hata_tur0_tum": null,
+   "kirpildi_t1_tetiklenenlerde": 0,
+   "tetiklenen_vakalar": [],
+   "delta_H03_S00": 0.0,
+   "delta_H03_H01": 0.0,
+   "delta_H03_H03sc": 0.0,
+   "mcnemar_vs_H01": {
+    "n": 20,
+    "b_wc": 0,
+    "c_cw": 0,
+    "p_cc": 1.0,
+    "lehte": false,
+    "w_c_ids": [],
+    "c_w_ids": []
+   },
+   "kararli_dogru": {
+    "n": 20,
+    "bozulma_H03": [],
+    "bozulma_S00": [],
+    "H03_vs_S00_cw": []
+   },
+   "temiz_val_delta_H03_S00": {
+    "tum": {
+     "n": 20,
+     "delta": 0.0
+    },
+    "altin7_haric": {
+     "n": 20,
+     "delta": 0.0
+    },
+    "guclu2_haric": {
+     "n": 20,
+     "delta": 0.0
+    }
+   },
+   "vs_cot": {
+    "acc_cot": 1.0,
+    "delta_H03_cot": 0.0,
+    "mcnemar": {
+     "n": 20,
+     "b_wc": 0,
+     "c_cw": 0,
+     "p_cc": 1.0,
+     "lehte": false,
+     "w_c_ids": [],
+     "c_w_ids": []
+    }
+   },
+   "sc_token_eslesik": {
+    "k": 1,
+    "n": 20,
+    "acc_H03": 1.0,
+    "acc_sc_kanonik": 1.0,
+    "acc_sc_beklenen": 1.0,
+    "delta_vs_kanonik": 0.0,
+    "delta_vs_beklenen": 0.0,
+    "mcnemar_vs_kanonik": {
+     "n": 20,
+     "b_wc": 0,
+     "c_cw": 0,
+     "p_cc": 1.0,
+     "lehte": false
+    }
+   },
+   "sc_cagri_eslesik": {
+    "k": 1,
+    "n": 20,
+    "acc_H03": 1.0,
+    "acc_sc_kanonik": 1.0,
+    "acc_sc_beklenen": 1.0,
+    "delta_vs_kanonik": 0.0,
+    "delta_vs_beklenen": 0.0,
+    "mcnemar_vs_kanonik": {
+     "n": 20,
+     "b_wc": 0,
+     "c_cw": 0,
+     "p_cc": 1.0,
+     "lehte": false
+    }
+   },
+   "duyarlilik_esik500": {
+    "n_tetik": 0,
+    "acc": 1.0,
+    "token_per_problem": 326.2,
+    "tetiklenen_S00_hata_orani": null
+   }
+  },
+  "toplam": {
+   "n_seed": 1,
+   "n_tetik_toplam": 0,
+   "net_kurtarma_toplam": 0,
+   "net_kurtarma_min_seed": 0,
+   "delta_H03_S00_ort": 0.0,
+   "tetik_orani_ort": 0.0,
+   "tetiklenen_S00_hata_orani_toplam": null,
+   "token_orani_H03_cot_ort": 0.9707,
+   "kart_kosullari (mekanik bayrak; karar tahlilcinin; 3 seed şartı)": {
+    "SINANAMADI: tetik toplamı < 4": true,
+    "OLDUR_a: net kurtarma toplamı ≤ 0": true,
+    "OLDUR_b: tetik oranı > %5 ∨ token > 1.5×CoT": false,
+    "OLDUR_c: tetiklenen S00 hata oranı < %20": null,
+    "PARETO: net toplam ≥ +2 ∧ min seed net ≥ 0 ∧ token ≤ 1.5×CoT": false,
+    "INCELE: ort Δ(H03−S00) > +0.01": false,
+    "INCELE: tetiklenen hata > %90 ∧ tetik oranı > %3": false,
+    "INCELE: H03 − CoT > +0.0234": false,
+    "n_seed_yeterli (=3)": false
+   }
+  }
+ }
+}

@@ -1,0 +1,371 @@
+{
+ "_aciklama": "ÖN-KAYIT (deney-yürütücü, 2026-10-24; hipotezler/H09-react.md ve notlar/on-kayit-ek.md v1.1 §11'den SONRA, kuyruk/ek-test-react.jsonl satırlarından ve hiçbir h09-react-test* koşumundan ÖNCE yazıldı; sonradan DEĞİŞTİRİLMEZ). İKİNCİ TEST AÇILIŞI penceresi (on-kayit-ek §11.5): kilit sonuclar/K5_TEST_KILIDI_ACIK (acilis 2026-10-24T02:48:49, kapsam H09'u anar) AÇIKKEN koşar; kilitsiz test satırı rc=2 ile reddedilir. ŞEF ÖN KOŞULLARI (bu kuyruk başlatılmadan): (i) ek-val-react aşama 3 kapısı + ek_analiz_h09.py --split val300 TAMAM (mekanik arıza/İNCELE yok), (ii) k_c/k_t §10 '(H09 ek satırı)' ve kilit dosyasına ek alanlar (kapsam_ek_v1_1, k_t_ek, sha256_ek) YAZILDI, (iii) bütçe kapısı 2 (butce_kapisi) geçti, (iv) konu.md (a2) kullanıcı onayı kullanıcının kendi mesajına karşı doğrulandı (§11.0). GİZLİLİK (K5 §6.2 aynen): koşum sırasında doğruluk OKUNMAZ → bu kapıda DOĞRULUK ALANI YOK; aralık/tavan/yön/seed-farkı kuralı YOK; yalnız MEKANİK alanlar. Kapı metriği = cagri_per_problem (mekanik; on-kayit-ek §11.5 'çağrı/problem' okunabilir alan). Bütün satırlar scripts/k5_test_sarmal.py içinden koşar: test kipinde metrics.json yalnız mekanik alanları taşır; oranların mekanik takma adları (toplam_arac_hata_orani, toplam_adim_siniri_orani, toplam_ayristirma_hatasi_orani, ...) sarmal desenine uyar. AŞAMALAR: 1 = test-dalı duman smoke20 S0 (test DIŞI veri; test komutunun birebir aynısı, --split smoke20); 2 = test1319[0:40] S0 (--limit 40; nihai kaydın parçası, atılmaz; DOĞRULUK OKUNMAZ); 3 = S0 --offset 40 (1279), S1, S2 (1319). Parçalar analizden önce varyantlar/h09-react/birlestir_h09.py ile birleştirilir (k5_birlestir iddiaları). MEKANİK KURALLAR = kart öldürme kuralları (ek-val-react.beklenti.json ile aynı) + test kipi alanları (k5_test_kipi = 1, k5_test_kilitli_var = 1, metrics.json'da test_/val_ anahtarı 0, progress.json'da skor alanı 0). KÜÇÜK-n TOLERANSI aynı. Aşama 3 son aşama → şef bitişte 'beklenti_kontrol.py --kuyruk ek-test-react --asama 3' koşar.",
+ "metrik": "cagri_per_problem",
+ "yon": "max",
+ "butce_kapisi": {
+  "bkz": "kuyruk/ek-val-react.beklenti.json butce_kapisi (kapı 2 bu kuyruktan ÖNCE)"
+ },
+ "asama": {
+  "1": {
+   "aciklama": "TEST-DALI DUMAN — smoke20 S0 (test DIŞI veri), test komutunun aynısı (h09-react-test-duman).",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h09-react-test-duman",
+     "alt": 1.0,
+     "ust": 7.0,
+     "kaynak": "H09 kart §3: 1–7 çağrı/problem"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_arac_kullanim_orani",
+     "alt": 0.01,
+     "ust": 1.0,
+     "kaynak": "plasebo yakalayıcı (smoke20 test dışı → mekanik)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_test_kipi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_metrics_test_anahtar",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n",
+     "alt": 20,
+     "ust": 20
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "H09 kart öldürme: kalıcı API hatası > 0 (K5 §6.1 kurtarmasından sonra)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "H09 kart öldürme: seed formülü, çağrı sırası/sayısı, {input}=CoT soru+biçim bayt eşitliği, istemde ####/altın, dogru yeniden üretimi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "H09 kart öldürme: son karar None > %5 (problem düzeyi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "H09 kart: length > %1; smoke20 küçük-n 1 olay"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_adim_siniri_orani",
+     "alt": 0.0,
+     "ust": 0.25,
+     "kaynak": "H09 kart öldürme: adım sınırına çarpan (generate) problem > %25"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_arac_hata_orani",
+     "alt": 0.0,
+     "ust": 0.4,
+     "kaynak": "H09 kart öldürme: araç hata oranı (hata gözlemi / araç çağrısı) > %40"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_ayristirma_hatasi_orani",
+     "alt": 0.0,
+     "ust": 0.3,
+     "kaynak": "H09 kart öldürme: ayrıştırma hatası > %30 (çağrı düzeyi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maks_cagri_per_problem",
+     "alt": 1,
+     "ust": 7,
+     "kaynak": "kart §3: problem başına en çok 6 iterasyon + 1 generate = 7 çağrı"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 900,
+     "kaynak": "kaba asılma dedektörü"
+    }
+   ]
+  },
+  "2": {
+   "aciklama": "TEST1319[0:40] × S0 (h09-react-test) — test dalının kod yolu (kilit, test1319 yolu, CoT test birleşik eşleşmesi, sarmal taşıması); DOĞRULUK OKUNMAZ.",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 1
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h09-react-test",
+     "alt": 1.0,
+     "ust": 7.0,
+     "kaynak": "H09 kart §3"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_test_kipi",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_test_kilitli_var",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_metrics_test_anahtar",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_metrics_val_anahtar",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_progress_skor_alani",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n",
+     "alt": 40,
+     "ust": 40
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "H09 kart öldürme: kalıcı API hatası > 0 (K5 §6.1 kurtarmasından sonra)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "H09 kart öldürme: seed formülü, çağrı sırası/sayısı, {input}=CoT soru+biçim bayt eşitliği, istemde ####/altın, dogru yeniden üretimi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "H09 kart öldürme: son karar None > %5 (problem düzeyi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani",
+     "alt": 0.0,
+     "ust": 0.025,
+     "kaynak": "H09 kart: length > %1; 40 problemde küçük-n 1 olay"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_adim_siniri_orani",
+     "alt": 0.0,
+     "ust": 0.25,
+     "kaynak": "H09 kart öldürme: adım sınırına çarpan (generate) problem > %25"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_arac_hata_orani",
+     "alt": 0.0,
+     "ust": 0.4,
+     "kaynak": "H09 kart öldürme: araç hata oranı (hata gözlemi / araç çağrısı) > %40"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_ayristirma_hatasi_orani",
+     "alt": 0.0,
+     "ust": 0.3,
+     "kaynak": "H09 kart öldürme: ayrıştırma hatası > %30 (çağrı düzeyi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maks_cagri_per_problem",
+     "alt": 1,
+     "ust": 7,
+     "kaynak": "kart §3: problem başına en çok 6 iterasyon + 1 generate = 7 çağrı"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 1500,
+     "kaynak": "kaba asılma dedektörü"
+    }
+   ]
+  },
+  "3": {
+   "aciklama": "TAM — S0 [40:] (1279) + S1, S2 (1319). Son aşama: şef bitişte elle sınar.",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 3
+    },
+    {
+     "tur": "aralik",
+     "varyant": "h09-react-test",
+     "alt": 1.0,
+     "ust": 7.0,
+     "kaynak": "H09 kart §3"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_test_kipi",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_test_kilitli_var",
+     "alt": 1,
+     "ust": 1
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_metrics_test_anahtar",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_metrics_val_anahtar",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "k5_progress_skor_alani",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n",
+     "alt": 1279,
+     "ust": 1319
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "H09 kart öldürme: kalıcı API hatası > 0 (K5 §6.1 kurtarmasından sonra)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_model_uyumsuz",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "n_kayit_denetim_hata",
+     "alt": 0,
+     "ust": 0,
+     "kaynak": "H09 kart öldürme: seed formülü, çağrı sırası/sayısı, {input}=CoT soru+biçim bayt eşitliği, istemde ####/altın, dogru yeniden üretimi"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "none_orani",
+     "alt": 0.0,
+     "ust": 0.05,
+     "kaynak": "H09 kart öldürme: son karar None > %5 (problem düzeyi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "kirpildi_orani",
+     "alt": 0.0,
+     "ust": 0.01,
+     "kaynak": "H09 kart: çağrı düzeyi length > %1"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_adim_siniri_orani",
+     "alt": 0.0,
+     "ust": 0.25,
+     "kaynak": "H09 kart öldürme: adım sınırına çarpan (generate) problem > %25"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_arac_hata_orani",
+     "alt": 0.0,
+     "ust": 0.4,
+     "kaynak": "H09 kart öldürme: araç hata oranı (hata gözlemi / araç çağrısı) > %40"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "toplam_ayristirma_hatasi_orani",
+     "alt": 0.0,
+     "ust": 0.3,
+     "kaynak": "H09 kart öldürme: ayrıştırma hatası > %30 (çağrı düzeyi)"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "maks_cagri_per_problem",
+     "alt": 1,
+     "ust": 7,
+     "kaynak": "kart §3: problem başına en çok 6 iterasyon + 1 generate = 7 çağrı"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "egitim_sure_sn",
+     "alt": 1,
+     "ust": 7200,
+     "kaynak": "kaba asılma dedektörü"
+    }
+   ]
+  }
+ }
+}

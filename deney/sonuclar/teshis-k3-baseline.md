@@ -1,0 +1,2 @@
+# Teşhis — k3-baseline aşama 2 beklenti İHLALİ (2026-10-20 15:52)
+Belirti: CoT val300[0:60] 0.9833 > beklenen üst 0.98. Kök neden: beklenti dayanağı K1 sondasının kaba regex ile ölçülmüş 0.72'si; kod doğru (seed'ler 56/60 farklı içerik, cevaplar modelin \boxed'ı, sızıntı assert'i geçti), val[0:60] kolay (6+ adım %3.3 vs %7.3). Düzeltme: kaynaklı beklenti (runs/teshis-sicaklik, train T=0.7 p≈0.943 ±2SE) → k3-baseline-v2 duman'dan; 10/10 rc=0. Ayrıntı: gunluk/deney-gunlugu.md arıza tablosu.

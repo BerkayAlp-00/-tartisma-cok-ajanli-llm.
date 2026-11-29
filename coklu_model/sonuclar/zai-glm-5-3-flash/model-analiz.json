@@ -1,0 +1,1686 @@
+{
+ "model": "zai-glm-5-3-flash",
+ "n": 1319,
+ "k_t": 11,
+ "h01_token_problem": 3826.0,
+ "sc_token_ornek": 351.9,
+ "dogruluk": {
+  "CoT": {
+   "seed": [
+    0.975,
+    0.9735,
+    0.9742
+   ],
+   "ort": 0.9742
+  },
+  "H01": {
+   "seed": [
+    0.978,
+    0.9742,
+    0.9795
+   ],
+   "ort": 0.9773
+  },
+  "L1": {
+   "seed": [
+    0.978,
+    0.9757,
+    0.9773
+   ],
+   "ort": 0.977
+  },
+  "SC-3": {
+   "seed": [
+    0.9773,
+    0.9788,
+    0.9773
+   ],
+   "ort": 0.9778
+  },
+  "SC-6": {
+   "seed": [
+    0.9773,
+    0.9765,
+    0.978
+   ],
+   "ort": 0.9773
+  },
+  "SC-11": {
+   "seed": [
+    0.9788,
+    0.9765,
+    0.9795
+   ],
+   "ort": 0.9783
+  },
+  "SC-13": {
+   "seed": [
+    0.9773,
+    0.9765,
+    0.9788
+   ],
+   "ort": 0.9775
+  },
+  "SC-30": {
+   "seed": [
+    0.978,
+    0.978,
+    0.978
+   ],
+   "ort": 0.978
+  }
+ },
+ "kiyas": {
+  "SC-6 − CoT": {
+   "ad": "SC-6 − CoT",
+   "aciklama": "keşifsel",
+   "n": 1319,
+   "seed": {
+    "0": {
+     "acc_var": 0.9773,
+     "acc_ref": 0.975,
+     "delta": 0.0023,
+     "b_wc": 8,
+     "c_cw": 5,
+     "p_cc": 0.5791,
+     "p_binom": 0.581055,
+     "lehte": true,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "1": {
+     "acc_var": 0.9765,
+     "acc_ref": 0.9735,
+     "delta": 0.003,
+     "b_wc": 9,
+     "c_cw": 5,
+     "p_cc": 0.422678,
+     "p_binom": 0.42395,
+     "lehte": true,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "2": {
+     "acc_var": 0.978,
+     "acc_ref": 0.9742,
+     "delta": 0.0038,
+     "b_wc": 8,
+     "c_cw": 3,
+     "p_cc": 0.2278,
+     "p_binom": 0.226562,
+     "lehte": true,
+     "p_holm": 0.6834,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    }
+   },
+   "acc_var_ort_std": [
+    0.9773,
+    0.0008
+   ],
+   "acc_ref_ort_std": [
+    0.9742,
+    0.0008
+   ],
+   "delta_ort": 0.003,
+   "delta_seed": [
+    0.0023,
+    0.003,
+    0.0038
+   ],
+   "b_toplam": 25,
+   "c_toplam": 13,
+   "bootstrap": {
+    "nokta": 0.003,
+    "ci95_problem": [
+     0.0,
+     0.0061
+    ],
+    "ci95_iki_duzey_B2000": [
+     -0.001,
+     0.0071
+    ]
+   },
+   "beklenen_ref": false,
+   "n_seed_lehte": 0,
+   "n_seed_aleyhte": 0
+  },
+  "SC-11 − CoT": {
+   "ad": "SC-11 − CoT",
+   "aciklama": "keşifsel",
+   "n": 1319,
+   "seed": {
+    "0": {
+     "acc_var": 0.9788,
+     "acc_ref": 0.975,
+     "delta": 0.0038,
+     "b_wc": 8,
+     "c_cw": 3,
+     "p_cc": 0.2278,
+     "p_binom": 0.226562,
+     "lehte": true,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "1": {
+     "acc_var": 0.9765,
+     "acc_ref": 0.9735,
+     "delta": 0.003,
+     "b_wc": 7,
+     "c_cw": 3,
+     "p_cc": 0.342782,
+     "p_binom": 0.34375,
+     "lehte": true,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "2": {
+     "acc_var": 0.9795,
+     "acc_ref": 0.9742,
+     "delta": 0.0053,
+     "b_wc": 9,
+     "c_cw": 2,
+     "p_cc": 0.07044,
+     "p_binom": 0.06543,
+     "lehte": true,
+     "p_holm": 0.3522,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    }
+   },
+   "acc_var_ort_std": [
+    0.9783,
+    0.0016
+   ],
+   "acc_ref_ort_std": [
+    0.9742,
+    0.0008
+   ],
+   "delta_ort": 0.004,
+   "delta_seed": [
+    0.0038,
+    0.003,
+    0.0053
+   ],
+   "b_toplam": 24,
+   "c_toplam": 8,
+   "bootstrap": {
+    "nokta": 0.004,
+    "ci95_problem": [
+     0.0008,
+     0.0071
+    ],
+    "ci95_iki_duzey_B2000": [
+     0.0003,
+     0.0083
+    ]
+   },
+   "beklenen_ref": false,
+   "n_seed_lehte": 0,
+   "n_seed_aleyhte": 0
+  },
+  "H01 − CoT": {
+   "ad": "H01 − CoT",
+   "aciklama": "keşifsel",
+   "n": 1319,
+   "seed": {
+    "0": {
+     "acc_var": 0.978,
+     "acc_ref": 0.975,
+     "delta": 0.003,
+     "b_wc": 9,
+     "c_cw": 5,
+     "p_cc": 0.422678,
+     "p_binom": 0.42395,
+     "lehte": true,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "1": {
+     "acc_var": 0.9742,
+     "acc_ref": 0.9735,
+     "delta": 0.0008,
+     "b_wc": 9,
+     "c_cw": 8,
+     "p_cc": 1.0,
+     "p_binom": 1.0,
+     "lehte": true,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "2": {
+     "acc_var": 0.9795,
+     "acc_ref": 0.9742,
+     "delta": 0.0053,
+     "b_wc": 10,
+     "c_cw": 3,
+     "p_cc": 0.096092,
+     "p_binom": 0.092285,
+     "lehte": true,
+     "p_holm": 0.384368,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    }
+   },
+   "acc_var_ort_std": [
+    0.9772,
+    0.0027
+   ],
+   "acc_ref_ort_std": [
+    0.9742,
+    0.0008
+   ],
+   "delta_ort": 0.003,
+   "delta_seed": [
+    0.003,
+    0.0008,
+    0.0053
+   ],
+   "b_toplam": 28,
+   "c_toplam": 16,
+   "bootstrap": {
+    "nokta": 0.003,
+    "ci95_problem": [
+     0.0005,
+     0.0058
+    ],
+    "ci95_iki_duzey_B2000": [
+     -0.0013,
+     0.0076
+    ]
+   },
+   "beklenen_ref": false,
+   "n_seed_lehte": 0,
+   "n_seed_aleyhte": 0
+  },
+  "H01 − SC-6": {
+   "ad": "H01 − SC-6",
+   "aciklama": "keşifsel",
+   "n": 1319,
+   "seed": {
+    "0": {
+     "acc_var": 0.978,
+     "acc_ref": 0.9773,
+     "delta": 0.0008,
+     "b_wc": 4,
+     "c_cw": 3,
+     "p_cc": 1.0,
+     "p_binom": 1.0,
+     "lehte": true,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "1": {
+     "acc_var": 0.9742,
+     "acc_ref": 0.9765,
+     "delta": -0.0023,
+     "b_wc": 5,
+     "c_cw": 8,
+     "p_cc": 0.5791,
+     "p_binom": 0.581055,
+     "lehte": false,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "2": {
+     "acc_var": 0.9795,
+     "acc_ref": 0.978,
+     "delta": 0.0015,
+     "b_wc": 4,
+     "c_cw": 2,
+     "p_cc": 0.683091,
+     "p_binom": 0.6875,
+     "lehte": true,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    }
+   },
+   "acc_var_ort_std": [
+    0.9772,
+    0.0027
+   ],
+   "acc_ref_ort_std": [
+    0.9773,
+    0.0008
+   ],
+   "delta_ort": 0.0,
+   "delta_seed": [
+    0.0008,
+    -0.0023,
+    0.0015
+   ],
+   "b_toplam": 13,
+   "c_toplam": 13,
+   "bootstrap": {
+    "nokta": 0.0,
+    "ci95_problem": [
+     -0.0025,
+     0.0028
+    ],
+    "ci95_iki_duzey_B2000": [
+     -0.004,
+     0.0038
+    ]
+   },
+   "beklenen_ref": false,
+   "n_seed_lehte": 0,
+   "n_seed_aleyhte": 0
+  },
+  "H01 − SC-11": {
+   "ad": "H01 − SC-11",
+   "aciklama": "keşifsel",
+   "n": 1319,
+   "seed": {
+    "0": {
+     "acc_var": 0.978,
+     "acc_ref": 0.9788,
+     "delta": -0.0008,
+     "b_wc": 3,
+     "c_cw": 4,
+     "p_cc": 1.0,
+     "p_binom": 1.0,
+     "lehte": false,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "1": {
+     "acc_var": 0.9742,
+     "acc_ref": 0.9765,
+     "delta": -0.0023,
+     "b_wc": 4,
+     "c_cw": 7,
+     "p_cc": 0.546494,
+     "p_binom": 0.548828,
+     "lehte": false,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    },
+    "2": {
+     "acc_var": 0.9795,
+     "acc_ref": 0.9795,
+     "delta": 0.0,
+     "b_wc": 3,
+     "c_cw": 3,
+     "p_cc": 0.683091,
+     "p_binom": 1.0,
+     "lehte": false,
+     "p_holm": 1.0,
+     "lehte_anlamli": false,
+     "aleyhte_anlamli": false
+    }
+   },
+   "acc_var_ort_std": [
+    0.9772,
+    0.0027
+   ],
+   "acc_ref_ort_std": [
+    0.9783,
+    0.0016
+   ],
+   "delta_ort": -0.001,
+   "delta_seed": [
+    -0.0008,
+    -0.0023,
+    0.0
+   ],
+   "b_toplam": 10,
+   "c_toplam": 14,
+   "bootstrap": {
+    "nokta": -0.001,
+    "ci95_problem": [
+     -0.0035,
+     0.0018
+    ],
+    "ci95_iki_duzey_B2000": [
+     -0.0045,
+     0.0023
+    ]
+   },
+   "beklenen_ref": false,
+   "n_seed_lehte": 0,
+   "n_seed_aleyhte": 0
+  }
+ },
+ "kategori": {
+  "adim": [
+   {
+    "kiyas": "SC-6 − CoT",
+    "kategori": "2",
+    "n": 326,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     -0.5112,
+     0.409
+    ],
+    "acc_var": 0.9877,
+    "acc_ref": 0.9877,
+    "seed": {
+     "0": {
+      "b": 1,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 2,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 2,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-6 − CoT",
+    "kategori": "3",
+    "n": 371,
+    "delta_pp": 0.5391,
+    "ga95_pp": [
+     0.0898,
+     1.0782
+    ],
+    "acc_var": 0.9757,
+    "acc_ref": 0.9704,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 4,
+      "c": 0,
+      "p_cc": 0.133614,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 3,
+      "c": 0,
+      "p_cc": 0.248213,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-6 − CoT",
+    "kategori": "4",
+    "n": 297,
+    "delta_pp": 0.3367,
+    "ga95_pp": [
+     -0.2245,
+     1.0101
+    ],
+    "acc_var": 0.9798,
+    "acc_ref": 0.9764,
+    "seed": {
+     "0": {
+      "b": 4,
+      "c": 0,
+      "p_cc": 0.133614,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 1,
+      "c": 1,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-6 − CoT",
+    "kategori": "5+",
+    "n": 325,
+    "delta_pp": 0.3077,
+    "ga95_pp": [
+     -0.4103,
+     1.0256
+    ],
+    "acc_var": 0.9662,
+    "acc_ref": 0.9631,
+    "seed": {
+     "0": {
+      "b": 3,
+      "c": 4,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 4,
+      "c": 2,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 3,
+      "c": 1,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-11 − CoT",
+    "kategori": "2",
+    "n": 326,
+    "delta_pp": 0.1022,
+    "ga95_pp": [
+     -0.5112,
+     0.6135
+    ],
+    "acc_var": 0.9888,
+    "acc_ref": 0.9877,
+    "seed": {
+     "0": {
+      "b": 1,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 2,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-11 − CoT",
+    "kategori": "3",
+    "n": 371,
+    "delta_pp": 0.5391,
+    "ga95_pp": [
+     0.0,
+     1.168
+    ],
+    "acc_var": 0.9757,
+    "acc_ref": 0.9704,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 4,
+      "c": 0,
+      "p_cc": 0.133614,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 3,
+      "c": 0,
+      "p_cc": 0.248213,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-11 − CoT",
+    "kategori": "4",
+    "n": 297,
+    "delta_pp": 0.5612,
+    "ga95_pp": [
+     0.1122,
+     1.2346
+    ],
+    "acc_var": 0.982,
+    "acc_ref": 0.9764,
+    "seed": {
+     "0": {
+      "b": 4,
+      "c": 0,
+      "p_cc": 0.133614,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 1,
+      "c": 1,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 1,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-11 − CoT",
+    "kategori": "5+",
+    "n": 325,
+    "delta_pp": 0.4103,
+    "ga95_pp": [
+     -0.4103,
+     1.1282
+    ],
+    "acc_var": 0.9672,
+    "acc_ref": 0.9631,
+    "seed": {
+     "0": {
+      "b": 3,
+      "c": 2,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 3,
+      "c": 1,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − CoT",
+    "kategori": "2",
+    "n": 326,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     -0.3067,
+     0.3067
+    ],
+    "acc_var": 0.9877,
+    "acc_ref": 0.9877,
+    "seed": {
+     "0": {
+      "b": 1,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 3,
+      "p_cc": 0.248213,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 2,
+      "c": 0,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − CoT",
+    "kategori": "3",
+    "n": 371,
+    "delta_pp": 0.2695,
+    "ga95_pp": [
+     -0.1797,
+     0.8086
+    ],
+    "acc_var": 0.973,
+    "acc_ref": 0.9704,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 3,
+      "p_cc": 0.248213,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 4,
+      "c": 0,
+      "p_cc": 0.133614,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 3,
+      "c": 1,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − CoT",
+    "kategori": "4",
+    "n": 297,
+    "delta_pp": 0.3367,
+    "ga95_pp": [
+     -0.2245,
+     1.0101
+    ],
+    "acc_var": 0.9798,
+    "acc_ref": 0.9764,
+    "seed": {
+     "0": {
+      "b": 3,
+      "c": 0,
+      "p_cc": 0.248213,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 2,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 1,
+      "c": 1,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − CoT",
+    "kategori": "5+",
+    "n": 325,
+    "delta_pp": 0.6154,
+    "ga95_pp": [
+     -0.1026,
+     1.3333
+    ],
+    "acc_var": 0.9692,
+    "acc_ref": 0.9631,
+    "seed": {
+     "0": {
+      "b": 5,
+      "c": 2,
+      "p_cc": 0.449692,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 3,
+      "c": 3,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 4,
+      "c": 1,
+      "p_cc": 0.371093,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-6",
+    "kategori": "2",
+    "n": 326,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     -0.3067,
+     0.3067
+    ],
+    "acc_var": 0.9877,
+    "acc_ref": 0.9877,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 1,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-6",
+    "kategori": "3",
+    "n": 371,
+    "delta_pp": -0.2695,
+    "ga95_pp": [
+     -0.7188,
+     0.0898
+    ],
+    "acc_var": 0.973,
+    "acc_ref": 0.9757,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 2,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 1,
+      "c": 1,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-6",
+    "kategori": "4",
+    "n": 297,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     -0.4489,
+     0.4489
+    ],
+    "acc_var": 0.9798,
+    "acc_ref": 0.9798,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 2,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 1,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-6",
+    "kategori": "5+",
+    "n": 325,
+    "delta_pp": 0.3077,
+    "ga95_pp": [
+     -0.5128,
+     1.2308
+    ],
+    "acc_var": 0.9692,
+    "acc_ref": 0.9662,
+    "seed": {
+     "0": {
+      "b": 4,
+      "c": 0,
+      "p_cc": 0.133614,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 4,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 2,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-11",
+    "kategori": "2",
+    "n": 326,
+    "delta_pp": -0.1022,
+    "ga95_pp": [
+     -0.5112,
+     0.2045
+    ],
+    "acc_var": 0.9877,
+    "acc_ref": 0.9888,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 2,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 1,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-11",
+    "kategori": "3",
+    "n": 371,
+    "delta_pp": -0.2695,
+    "ga95_pp": [
+     -0.6289,
+     0.0
+    ],
+    "acc_var": 0.973,
+    "acc_ref": 0.9757,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 2,
+      "p_cc": 0.4795,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-11",
+    "kategori": "4",
+    "n": 297,
+    "delta_pp": -0.2245,
+    "ga95_pp": [
+     -0.6734,
+     0.2245
+    ],
+    "acc_var": 0.9798,
+    "acc_ref": 0.982,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 2,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-11",
+    "kategori": "5+",
+    "n": 325,
+    "delta_pp": 0.2051,
+    "ga95_pp": [
+     -0.6154,
+     1.1282
+    ],
+    "acc_var": 0.9692,
+    "acc_ref": 0.9672,
+    "seed": {
+     "0": {
+      "b": 3,
+      "c": 1,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 3,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 2,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   }
+  ],
+  "islem": [
+   {
+    "kiyas": "SC-6 − CoT",
+    "kategori": "TC",
+    "n": 121,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     0.0,
+     0.0
+    ],
+    "acc_var": 0.9835,
+    "acc_ref": 0.9835,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-6 − CoT",
+    "kategori": "CB",
+    "n": 604,
+    "delta_pp": 0.4967,
+    "ga95_pp": [
+     0.1656,
+     0.883
+    ],
+    "acc_var": 0.9768,
+    "acc_ref": 0.9719,
+    "seed": {
+     "0": {
+      "b": 4,
+      "c": 3,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 6,
+      "c": 1,
+      "p_cc": 0.13057,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 4,
+      "c": 1,
+      "p_cc": 0.371093,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-6 − CoT",
+    "kategori": "OKY",
+    "n": 594,
+    "delta_pp": 0.1684,
+    "ga95_pp": [
+     -0.3928,
+     0.7295
+    ],
+    "acc_var": 0.9764,
+    "acc_ref": 0.9747,
+    "seed": {
+     "0": {
+      "b": 4,
+      "c": 2,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 3,
+      "c": 4,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 4,
+      "c": 2,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-11 − CoT",
+    "kategori": "TC",
+    "n": 121,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     0.0,
+     0.0
+    ],
+    "acc_var": 0.9835,
+    "acc_ref": 0.9835,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-11 − CoT",
+    "kategori": "CB",
+    "n": 604,
+    "delta_pp": 0.6071,
+    "ga95_pp": [
+     0.2208,
+     1.0486
+    ],
+    "acc_var": 0.9779,
+    "acc_ref": 0.9719,
+    "seed": {
+     "0": {
+      "b": 4,
+      "c": 1,
+      "p_cc": 0.371093,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 4,
+      "c": 1,
+      "p_cc": 0.371093,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 5,
+      "c": 0,
+      "p_cc": 0.073638,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "SC-11 − CoT",
+    "kategori": "OKY",
+    "n": 594,
+    "delta_pp": 0.2806,
+    "ga95_pp": [
+     -0.2806,
+     0.8418
+    ],
+    "acc_var": 0.9776,
+    "acc_ref": 0.9747,
+    "seed": {
+     "0": {
+      "b": 4,
+      "c": 2,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 3,
+      "c": 2,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 4,
+      "c": 2,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − CoT",
+    "kategori": "TC",
+    "n": 121,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     0.0,
+     0.0
+    ],
+    "acc_var": 0.9835,
+    "acc_ref": 0.9835,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − CoT",
+    "kategori": "CB",
+    "n": 604,
+    "delta_pp": 0.3311,
+    "ga95_pp": [
+     -0.0552,
+     0.7726
+    ],
+    "acc_var": 0.9752,
+    "acc_ref": 0.9719,
+    "seed": {
+     "0": {
+      "b": 4,
+      "c": 2,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 4,
+      "c": 2,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 5,
+      "c": 3,
+      "p_cc": 0.723674,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − CoT",
+    "kategori": "OKY",
+    "n": 594,
+    "delta_pp": 0.3367,
+    "ga95_pp": [
+     -0.0561,
+     0.7856
+    ],
+    "acc_var": 0.9781,
+    "acc_ref": 0.9747,
+    "seed": {
+     "0": {
+      "b": 5,
+      "c": 3,
+      "p_cc": 0.723674,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 5,
+      "c": 6,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 5,
+      "c": 0,
+      "p_cc": 0.073638,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-6",
+    "kategori": "TC",
+    "n": 121,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     0.0,
+     0.0
+    ],
+    "acc_var": 0.9835,
+    "acc_ref": 0.9835,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-6",
+    "kategori": "CB",
+    "n": 604,
+    "delta_pp": -0.1656,
+    "ga95_pp": [
+     -0.5519,
+     0.1656
+    ],
+    "acc_var": 0.9752,
+    "acc_ref": 0.9768,
+    "seed": {
+     "0": {
+      "b": 2,
+      "c": 1,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 3,
+      "c": 6,
+      "p_cc": 0.504985,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 1,
+      "c": 2,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-6",
+    "kategori": "OKY",
+    "n": 594,
+    "delta_pp": 0.1684,
+    "ga95_pp": [
+     -0.2806,
+     0.7295
+    ],
+    "acc_var": 0.9781,
+    "acc_ref": 0.9764,
+    "seed": {
+     "0": {
+      "b": 2,
+      "c": 2,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 2,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 3,
+      "c": 0,
+      "p_cc": 0.248213,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-11",
+    "kategori": "TC",
+    "n": 121,
+    "delta_pp": 0.0,
+    "ga95_pp": [
+     0.0,
+     0.0
+    ],
+    "acc_var": 0.9835,
+    "acc_ref": 0.9835,
+    "seed": {
+     "0": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 0,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-11",
+    "kategori": "CB",
+    "n": 604,
+    "delta_pp": -0.2759,
+    "ga95_pp": [
+     -0.6071,
+     0.0
+    ],
+    "acc_var": 0.9752,
+    "acc_ref": 0.9779,
+    "seed": {
+     "0": {
+      "b": 1,
+      "c": 2,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 3,
+      "p_cc": 1.0,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 0,
+      "c": 3,
+      "p_cc": 0.248213,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   },
+   {
+    "kiyas": "H01 − SC-11",
+    "kategori": "OKY",
+    "n": 594,
+    "delta_pp": 0.0561,
+    "ga95_pp": [
+     -0.3928,
+     0.6173
+    ],
+    "acc_var": 0.9781,
+    "acc_ref": 0.9776,
+    "seed": {
+     "0": {
+      "b": 2,
+      "c": 2,
+      "p_cc": 0.617075,
+      "p_holm": 1.0
+     },
+     "1": {
+      "b": 2,
+      "c": 4,
+      "p_cc": 0.683091,
+      "p_holm": 1.0
+     },
+     "2": {
+      "b": 3,
+      "c": 0,
+      "p_cc": 0.248213,
+      "p_holm": 1.0
+     }
+    },
+    "n_seed_ham_lehte": 0,
+    "n_seed_lehte": 0,
+    "n_seed_aleyhte": 0
+   }
+  ]
+ }
+}

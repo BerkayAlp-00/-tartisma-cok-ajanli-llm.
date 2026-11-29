@@ -1,0 +1,91 @@
+{
+ "_aciklama": "ÖN-KAYIT (deney-yürütücü, 2026-10-21; hipotezler/H07-tot.md, hipotezler/H08-tam-mimari.md ve notlar/on-kayit-ek.md v1.0'dan SONRA, kuyruk/ek-test.jsonl satırlarından ve hiçbir ek-test koşumundan ÖNCE yazıldı; sonradan DEĞİŞTİRİLMEZ). İKİNCİ TEST AÇILIŞI (on-kayit-ek §3): kapsam yalnız E1 (H07 ToT) ve E2a/E2 (H04-test → H08) YENİ çağrıları; CoT/SC/H01 test kayıtları yeniden koşulmaz. Bu kuyruk YALNIZ şef sonuclar/K5_TEST_KILIDI_ACIK dosyasını (acilis: 2) yeniden oluşturduktan sonra başlar; kilitsiz test satırı rc=2 ile reddedilir. GİZLİLİK (on-kayit-ek §3 = K5 §6.2 aynen): koşum sırasında doğruluk OKUNMAZ → bu kapıda DOĞRULUK ALANI YOK, aralık/tavan/yön/seed-farkı/kol-farkı kuralı YOK; yalnız MEKANİK alanlar. Kapı metriği = cagri_per_problem (ToT 1; H04-test 7 = 3 tur-0 kayıttan + 1 Critic + 3 tur-1; H08 8 = 7 kayıttan + 1 Judge). Bütün satırlar scripts/k5_test_sarmal.py içinden koşar: test kipinde metrics.json yalnız mekanik alanları taşır, doğruluk türevleri test_kilitli.json'a taşınır; mekanik takma adlar (none_orani_tot, kirpildi_orani_tot, none_orani_karar_h04/h08, none_orani_judge, kirpildi_orani_judge, kirpildi_orani_critic, none_orani_critic_verdict, kirpildi_orani_t1, n_kayit_denetim_hata) sarmalın mekanik desenine uyar. AŞAMALAR (on-kayit-ek §2.6): 1 = duman smoke20 S0 (test DIŞI; test komutunun birebir aynısı, --split smoke20): h07-tot-test-duman (20), h04-test-duman (80; H01 test dumanı runs/20261020-205602_h01-test-duman_s0 üzerinde), h08-test-duman (20; --kaynak-varyant h04-test-duman). 2 = test1319[0:40] S0 (--limit 40; nihai kaydın parçası, atılmaz): h07-tot-test (40), h04-test (160; --h01-run H01 test birleşik s0), h08-test (40; --kaynak-varyant h04-test → aynı aşamada az önce biten [0:40] parçası). 3 = tam: h07-tot-test S0 --offset 40 (1279), S1, S2 (1319); h04-test ve h08-test seed seed sıralı (h04-test S → h08-test S; S0 --offset 40). Parçalar analizden önce scripts/ek_birlestir.py ile birleştirilir (--kol tot/h04/h08). MEKANİK KURALLAR = kartların öldürme kuralları (ek-val.beklenti.json açıklamasıyla aynı) + K5 §6.1/§4.1-F6: kalıcı API hatası 0, kayıt denetimi 0, seed formülü (kayıt denetiminde), test kipi alanları (k5_test_kipi = 1, k5_test_kilitli_var = 1, metrics.json'da test_/val_ anahtarı 0, progress.json'da skor alanı 0). KÜÇÜK-n TOLERANSI (K5 ile aynı): smoke20'de 1 olay/20 = 0.05; 40 problemde 1 olay = 0.025; tam koşumda kart yüzdeleri aynen. Süre üst sınırları kaba asılma dedektörüdür (170 istek/dk: ToT tam ≈ 10–30 dk, H04-test tam ≈ 35–60 dk, H08-test tam ≈ 10–25 dk). Aşama 3 son aşama olduğundan kuyruk kapısı onu otomatik sınamaz; şef bitişte 'beklenti_kontrol.py --kuyruk ek-test --asama 3' koşar.",
+ "metrik": "cagri_per_problem",
+ "yon": "max",
+ "asama": {
+  "1": {
+   "aciklama": "DUMAN — smoke20 (test DIŞI), test komutunun aynısı: ToT S0 (20), H04-test S0 (80), H08-test S0 (20). Kod yolu, sarmal (test dışı kipte no-op + k5_* alanları), kaynak çözümü, çağrı/problem.",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "min_kosum", "n": 3},
+    {"tur": "aralik", "varyant": "h07-tot-test-duman", "alt": 1, "ust": 1, "kaynak": "H07 kart Bütçe: 1 çağrı/problem"},
+    {"tur": "aralik", "varyant": "h04-test-duman", "alt": 7, "ust": 7, "kaynak": "H08 kart §2 maliyet: tur-0 3 (kayıt) + Critic 1 + tur-1 3"},
+    {"tur": "aralik", "varyant": "h08-test-duman", "alt": 8, "ust": 8, "kaynak": "H08 kart Bütçe: 8 çağrı/problem"},
+    {"tur": "ikincil_aralik", "metrik": "n", "alt": 20, "ust": 20},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_tot", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_tot", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_karar_h04", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_karar_h08", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_judge", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_judge", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_critic", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_critic_verdict", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kipi", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_test_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 900}
+   ]
+  },
+  "2": {
+   "aciklama": "TEST1319[0:40] × S0 (ToT 40, H04-test 160, H08-test 40 çağrı) — test dalının kod yolu (kilit, test1319 yolu, birleşik H01 yükleyici, kaynak çözümü, test_ önekleri, sarmal taşıması); DOĞRULUK OKUNMAZ.",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "min_kosum", "n": 3},
+    {"tur": "aralik", "varyant": "h07-tot-test", "alt": 1, "ust": 1, "kaynak": "H07 kart Bütçe"},
+    {"tur": "aralik", "varyant": "h04-test", "alt": 7, "ust": 7, "kaynak": "H08 kart §2 maliyet"},
+    {"tur": "aralik", "varyant": "h08-test", "alt": 8, "ust": 8, "kaynak": "H08 kart Bütçe"},
+    {"tur": "ikincil_aralik", "metrik": "n", "alt": 40, "ust": 40},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_tot", "alt": 0.0, "ust": 0.05, "kaynak": "H07 kart: None > %5"},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_tot", "alt": 0.0, "ust": 0.025, "kaynak": "H07 kart: length > %1; 1 olay/40"},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_karar_h04", "alt": 0.0, "ust": 0.025, "kaynak": "on-kayit-ek §7 F6: son karar None > %2; 1 olay/40"},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_karar_h08", "alt": 0.0, "ust": 0.025, "kaynak": "H08 kart: son karar None > %2; 1 olay/40"},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_judge", "alt": 0.0, "ust": 0.025, "kaynak": "H08 kart: Judge None > %3"},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_judge", "alt": 0.0, "ust": 0.025, "kaynak": "H08 kart: Judge length > %1; 1 olay/40"},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.01, "kaynak": "H08 kart: tur-1 length > %1"},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_critic", "alt": 0.0, "ust": 0.025, "kaynak": "H08 kart: Critic length > %2; 1 olay/40"},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_critic_verdict", "alt": 0.0, "ust": 0.05, "kaynak": "H08 kart: VERDICT ayrıştırılamayan > %5"},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kipi", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kilitli_var", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_test_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_val_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_progress_skor_alani", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 1500}
+   ]
+  },
+  "3": {
+   "aciklama": "TAM: ToT S0 [40:] + S1, S2; H04-test ve H08-test S0 [40:] + S1, S2 (seed sıralı). Son aşama: şef bitişte elle sınar.",
+   "kurallar": [
+    {"tur": "sonlu"},
+    {"tur": "min_kosum", "n": 9},
+    {"tur": "aralik", "varyant": "h07-tot-test", "alt": 1, "ust": 1, "kaynak": "H07 kart Bütçe"},
+    {"tur": "aralik", "varyant": "h04-test", "alt": 7, "ust": 7, "kaynak": "H08 kart §2"},
+    {"tur": "aralik", "varyant": "h08-test", "alt": 8, "ust": 8, "kaynak": "H08 kart Bütçe"},
+    {"tur": "ikincil_aralik", "metrik": "n", "alt": 1279, "ust": 1319},
+    {"tur": "ikincil_aralik", "metrik": "n_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_model_uyumsuz", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "n_kayit_denetim_hata", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_tot", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_tot", "alt": 0.0, "ust": 0.01},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_karar_h04", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_karar_h08", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_judge", "alt": 0.0, "ust": 0.03},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_judge", "alt": 0.0, "ust": 0.01},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_t1", "alt": 0.0, "ust": 0.01},
+    {"tur": "ikincil_aralik", "metrik": "kirpildi_orani_critic", "alt": 0.0, "ust": 0.02},
+    {"tur": "ikincil_aralik", "metrik": "none_orani_critic_verdict", "alt": 0.0, "ust": 0.05},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kipi", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_test_kilitli_var", "alt": 1, "ust": 1},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_test_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_metrics_val_anahtar", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "k5_progress_skor_alani", "alt": 0, "ust": 0},
+    {"tur": "ikincil_aralik", "metrik": "egitim_sure_sn", "alt": 1, "ust": 7200}
+   ]
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "surum": "platinum-eslem-v1",
+ "kaynak": "madrylab/gsm8k-platinum",
+ "revizyon": "e762492455a1cf7967de89f05b6bef72fc713b66",
+ "parquet": "main/test-00000-of-00001.parquet",
+ "parquet_sha256": "0c466762794c61ef364b7f72c3cb7e8bf9e5d8feca2c62e1bfce81eae7c7a1ea",
+ "test1319_sha256": "4088c51b6548e604e744c3b7d5e9d360215f382709252822ba846a51ba2c210c",
+ "kural": "NFC + \\s+→' ' + strip; birebir eşleşme (on-kayit-K5 §3.4)",
+ "olusturma_utc": "2026-10-21T00:14:34+00:00",
+ "n": 10,
+ "gold": {
+  "test-288": 4,
+  "test-403": 135,
+  "test-454": 240,
+  "test-649": 160000,
+  "test-749": 6,
+  "test-823": 18,
+  "test-952": 1800,
+  "test-1035": 40,
+  "test-1071": 257,
+  "test-1309": 2180
+ }
+}
